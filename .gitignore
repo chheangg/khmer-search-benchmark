@@ -5,3 +5,5 @@ runs-qb/
 __pycache__/
 issues/
 private/
+data/typos/learn/
+data/typos/test/

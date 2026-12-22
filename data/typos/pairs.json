@@ -1,0 +1,5504 @@
+[
+{
+"misspelling": "សំណើរ",
+"correction": "សំណើ",
+"sessions": 533,
+"clients": 449
+},
+{
+"misspelling": "បង្ករ",
+"correction": "បង្ក",
+"sessions": 245,
+"clients": 201
+},
+{
+"misspelling": "ស្នើរ",
+"correction": "ស្នើ",
+"sessions": 227,
+"clients": 202
+},
+{
+"misspelling": "ស្តង់ដារ",
+"correction": "ស្ដង់ដា",
+"sessions": 208,
+"clients": 181
+},
+{
+"misspelling": "ផ្ញើរ",
+"correction": "ផ្ញើ",
+"sessions": 195,
+"clients": 183
+},
+{
+"misspelling": "ថវិការ",
+"correction": "ថវិកា",
+"sessions": 156,
+"clients": 136
+},
+{
+"misspelling": "ស្មើរ",
+"correction": "ស្មើ",
+"sessions": 153,
+"clients": 133
+},
+{
+"misspelling": "ពិសារ",
+"correction": "ពិសា",
+"sessions": 141,
+"clients": 127
+},
+{
+"misspelling": "ខ្សែរ",
+"correction": "ខ្សែ",
+"sessions": 134,
+"clients": 119
+},
+{
+"misspelling": "អភិវឌ្ឍន",
+"correction": "អភិវឌ្ឍ",
+"sessions": 129,
+"clients": 120
+},
+{
+"misspelling": "អនុវត្តន",
+"correction": "អនុវត្ត",
+"sessions": 104,
+"clients": 98
+},
+{
+"misspelling": "ចរិក",
+"correction": "ចរិត",
+"sessions": 102,
+"clients": 87
+},
+{
+"misspelling": "សម្លរ",
+"correction": "សម្ល",
+"sessions": 97,
+"clients": 89
+},
+{
+"misspelling": "ចរចារ",
+"correction": "ចរចា",
+"sessions": 94,
+"clients": 86
+},
+{
+"misspelling": "ជម្រុញ",
+"correction": "ជំរុញ",
+"sessions": 92,
+"clients": 80
+},
+{
+"misspelling": "សំលេង",
+"correction": "សំឡេង",
+"sessions": 89,
+"clients": 75
+},
+{
+"misspelling": "សម្រាម",
+"correction": "សំរាម",
+"sessions": 82,
+"clients": 75
+},
+{
+"misspelling": "ប៊ិច",
+"correction": "ប៊ិក",
+"sessions": 82,
+"clients": 76
+},
+{
+"misspelling": "បន្តរ",
+"correction": "បន្ត",
+"sessions": 77,
+"clients": 71
+},
+{
+"misspelling": "ឪកាស",
+"correction": "ឱកាស",
+"sessions": 76,
+"clients": 60
+},
+{
+"misspelling": "ចំហរ",
+"correction": "ចំហ",
+"sessions": 74,
+"clients": 63
+},
+{
+"misspelling": "រងារ",
+"correction": "រងា",
+"sessions": 73,
+"clients": 69
+},
+{
+"misspelling": "ចំនុច",
+"correction": "ចំណុច",
+"sessions": 73,
+"clients": 67
+},
+{
+"misspelling": "បញ្ជារ",
+"correction": "បញ្ជា",
+"sessions": 68,
+"clients": 64
+},
+{
+"misspelling": "សម្ភាសន",
+"correction": "សម្ភាស",
+"sessions": 66,
+"clients": 62
+},
+{
+"misspelling": "សុបិន្ត",
+"correction": "សុបិន",
+"sessions": 63,
+"clients": 60
+},
+{
+"misspelling": "សហការណ",
+"correction": "សហការ",
+"sessions": 63,
+"clients": 61
+},
+{
+"misspelling": "មាយាទ",
+"correction": "មារយាទ",
+"sessions": 62,
+"clients": 58
+},
+{
+"misspelling": "កាដូរ",
+"correction": "កាដូ",
+"sessions": 61,
+"clients": 56
+},
+{
+"misspelling": "រក្សារ",
+"correction": "រក្សា",
+"sessions": 60,
+"clients": 54
+},
+{
+"misspelling": "ទ្វេរ",
+"correction": "ទ្វេ",
+"sessions": 59,
+"clients": 57
+},
+{
+"misspelling": "ដៃគូរ",
+"correction": "ដៃគូ",
+"sessions": 59,
+"clients": 57
+},
+{
+"misspelling": "សម្ភោធ",
+"correction": "សម្ពោធ",
+"sessions": 57,
+"clients": 54
+},
+{
+"misspelling": "លម្អរ",
+"correction": "លម្អ",
+"sessions": 53,
+"clients": 48
+},
+{
+"misspelling": "បញ្ជីរ",
+"correction": "បញ្ជី",
+"sessions": 53,
+"clients": 48
+},
+{
+"misspelling": "ហិរ",
+"correction": "ហឹរ",
+"sessions": 52,
+"clients": 47
+},
+{
+"misspelling": "ស្ថាបន",
+"correction": "ស្ថាប័ន",
+"sessions": 52,
+"clients": 45
+},
+{
+"misspelling": "បណ្តារ",
+"correction": "បណ្ដា",
+"sessions": 52,
+"clients": 47
+},
+{
+"misspelling": "តំណរ",
+"correction": "តំណ",
+"sessions": 52,
+"clients": 48
+},
+{
+"misspelling": "សមាគមន",
+"correction": "សមាគម",
+"sessions": 50,
+"clients": 45
+},
+{
+"misspelling": "បង្គារ",
+"correction": "បង្គា",
+"sessions": 49,
+"clients": 46
+},
+{
+"misspelling": "ឧកាស",
+"correction": "ឱកាស",
+"sessions": 48,
+"clients": 39
+},
+{
+"misspelling": "ទទេរ",
+"correction": "ទទេ",
+"sessions": 48,
+"clients": 35
+},
+{
+"misspelling": "ទូរស័ព្ទ",
+"correction": "ទូរសព្ទ",
+"sessions": 48,
+"clients": 46
+},
+{
+"misspelling": "សំបូរ",
+"correction": "សម្បូរ",
+"sessions": 46,
+"clients": 43
+},
+{
+"misspelling": "អភិវឌ្ឋ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 44,
+"clients": 44
+},
+{
+"misspelling": "កំរិត",
+"correction": "កម្រិត",
+"sessions": 43,
+"clients": 40
+},
+{
+"misspelling": "កំឡុង",
+"correction": "កំលុង",
+"sessions": 42,
+"clients": 37
+},
+{
+"misspelling": "មាតិការ",
+"correction": "មាតិកា",
+"sessions": 41,
+"clients": 40
+},
+{
+"misspelling": "កម្រឹត",
+"correction": "កម្រិត",
+"sessions": 40,
+"clients": 38
+},
+{
+"misspelling": "ភាសារ",
+"correction": "ភាសា",
+"sessions": 40,
+"clients": 38
+},
+{
+"misspelling": "ចចារ",
+"correction": "ចរចា",
+"sessions": 40,
+"clients": 37
+},
+{
+"misspelling": "ស្មារ",
+"correction": "ស្មា",
+"sessions": 40,
+"clients": 38
+},
+{
+"misspelling": "លំហរ",
+"correction": "លំហ",
+"sessions": 38,
+"clients": 32
+},
+{
+"misspelling": "សិក្សារ",
+"correction": "សិក្សា",
+"sessions": 38,
+"clients": 31
+},
+{
+"misspelling": "គៀប",
+"correction": "គាប",
+"sessions": 37,
+"clients": 29
+},
+{
+"misspelling": "អសយដ្ឋាន",
+"correction": "អាសយដ្ឋាន",
+"sessions": 36,
+"clients": 36
+},
+{
+"misspelling": "រចនាបទ",
+"correction": "រចនាបថ",
+"sessions": 36,
+"clients": 34
+},
+{
+"misspelling": "សម្ភារ៖",
+"correction": "សម្ភារៈ",
+"sessions": 36,
+"clients": 35
+},
+{
+"misspelling": "លំហែរ",
+"correction": "លំហែ",
+"sessions": 36,
+"clients": 33
+},
+{
+"misspelling": "បទពិសោធន",
+"correction": "បទពិសោធ",
+"sessions": 36,
+"clients": 35
+},
+{
+"misspelling": "ទេសចរណ",
+"correction": "ទេសចរ",
+"sessions": 36,
+"clients": 36
+},
+{
+"misspelling": "សរសរ",
+"correction": "សសរ",
+"sessions": 35,
+"clients": 33
+},
+{
+"misspelling": "ស្រឡាញ",
+"correction": "ស្រលាញ់",
+"sessions": 35,
+"clients": 35
+},
+{
+"misspelling": "ក្រលេក",
+"correction": "ក្រឡេក",
+"sessions": 35,
+"clients": 31
+},
+{
+"misspelling": "លក្ខណ្ឌ",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 35,
+"clients": 34
+},
+{
+"misspelling": "ម៉ូដ",
+"correction": "ម៉ូត",
+"sessions": 34,
+"clients": 31
+},
+{
+"misspelling": "សំរាក",
+"correction": "សម្រាក",
+"sessions": 34,
+"clients": 32
+},
+{
+"misspelling": "សង្វេក",
+"correction": "សង្វេគ",
+"sessions": 34,
+"clients": 34
+},
+{
+"misspelling": "អទិភាព",
+"correction": "អាទិភាព",
+"sessions": 33,
+"clients": 30
+},
+{
+"misspelling": "លំអរ",
+"correction": "លំអ",
+"sessions": 33,
+"clients": 32
+},
+{
+"misspelling": "បរិវេន",
+"correction": "បរិវេណ",
+"sessions": 33,
+"clients": 33
+},
+{
+"misspelling": "សរស",
+"correction": "សសរ",
+"sessions": 32,
+"clients": 31
+},
+{
+"misspelling": "ពុម្ភ",
+"correction": "ពុម្ព",
+"sessions": 32,
+"clients": 32
+},
+{
+"misspelling": "ចរឹក",
+"correction": "ចរិត",
+"sessions": 32,
+"clients": 31
+},
+{
+"misspelling": "ចរឹត",
+"correction": "ចរិត",
+"sessions": 32,
+"clients": 30
+},
+{
+"misspelling": "អាស័យដ្ឋាន",
+"correction": "អាសយដ្ឋាន",
+"sessions": 31,
+"clients": 31
+},
+{
+"misspelling": "បញ្ហារ",
+"correction": "បញ្ហា",
+"sessions": 31,
+"clients": 27
+},
+{
+"misspelling": "ព័ត៍មាន",
+"correction": "ព័ត៌មាន",
+"sessions": 31,
+"clients": 31
+},
+{
+"misspelling": "ត្រឡប",
+"correction": "ត្រលប់",
+"sessions": 31,
+"clients": 27
+},
+{
+"misspelling": "បារម្ម",
+"correction": "បារម្ភ",
+"sessions": 30,
+"clients": 30
+},
+{
+"misspelling": "អាសារ",
+"correction": "អាសា",
+"sessions": 30,
+"clients": 25
+},
+{
+"misspelling": "ដង្ហែរ",
+"correction": "ដង្ហែ",
+"sessions": 29,
+"clients": 25
+},
+{
+"misspelling": "ទង្វើរ",
+"correction": "ទង្វើ",
+"sessions": 29,
+"clients": 28
+},
+{
+"misspelling": "អភិវឌ្ឃ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 29,
+"clients": 28
+},
+{
+"misspelling": "អនុញ្ញាត្ត",
+"correction": "អនុញ្ញាត",
+"sessions": 28,
+"clients": 28
+},
+{
+"misspelling": "អភិវឌ្ឌ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 28,
+"clients": 24
+},
+{
+"misspelling": "សំរេច",
+"correction": "សម្រេច",
+"sessions": 28,
+"clients": 25
+},
+{
+"misspelling": "ខ្ចិល",
+"correction": "ខ្ជិល",
+"sessions": 28,
+"clients": 22
+},
+{
+"misspelling": "ជំរាប",
+"correction": "ជម្រាប",
+"sessions": 28,
+"clients": 26
+},
+{
+"misspelling": "ស្លរ",
+"correction": "ស្ល",
+"sessions": 27,
+"clients": 24
+},
+{
+"misspelling": "ចំនេញ",
+"correction": "ចំណេញ",
+"sessions": 27,
+"clients": 24
+},
+{
+"misspelling": "ខ័ណ្ឌ",
+"correction": "ខណ្ឌ",
+"sessions": 27,
+"clients": 26
+},
+{
+"misspelling": "ជ្រៀប",
+"correction": "ជ្រាប",
+"sessions": 26,
+"clients": 25
+},
+{
+"misspelling": "និរន្តភាព",
+"correction": "និរន្តរភាព",
+"sessions": 26,
+"clients": 26
+},
+{
+"misspelling": "សណ្តាន",
+"correction": "សន្តាន",
+"sessions": 26,
+"clients": 26
+},
+{
+"misspelling": "វាចារ",
+"correction": "វាចា",
+"sessions": 25,
+"clients": 23
+},
+{
+"misspelling": "គំរូរ",
+"correction": "គំរូ",
+"sessions": 25,
+"clients": 25
+},
+{
+"misspelling": "បញ្ចូន",
+"correction": "បញ្ជូន",
+"sessions": 25,
+"clients": 22
+},
+{
+"misspelling": "សមត្ថិភាព",
+"correction": "សមត្ថភាព",
+"sessions": 25,
+"clients": 25
+},
+{
+"misspelling": "ព្រៀង",
+"correction": "ព្រាង",
+"sessions": 24,
+"clients": 24
+},
+{
+"misspelling": "វិញ្ញាសារ",
+"correction": "វិញ្ញាសា",
+"sessions": 24,
+"clients": 22
+},
+{
+"misspelling": "បេសកម្ម",
+"correction": "បេសកកម្ម",
+"sessions": 24,
+"clients": 24
+},
+{
+"misspelling": "និមួយ",
+"correction": "នីមួយ",
+"sessions": 24,
+"clients": 23
+},
+{
+"misspelling": "ព័តមាន",
+"correction": "ព័ត៌មាន",
+"sessions": 24,
+"clients": 24
+},
+{
+"misspelling": "សម្ភារ៖",
+"correction": "សម្ភារ",
+"sessions": 24,
+"clients": 24
+},
+{
+"misspelling": "ចង្ការ",
+"correction": "ចង្កា",
+"sessions": 24,
+"clients": 20
+},
+{
+"misspelling": "អារហារ",
+"correction": "អាហារ",
+"sessions": 23,
+"clients": 19
+},
+{
+"misspelling": "នាយិការ",
+"correction": "នាយិកា",
+"sessions": 23,
+"clients": 23
+},
+{
+"misspelling": "ច្រល",
+"correction": "ច្រឡំ",
+"sessions": 23,
+"clients": 21
+},
+{
+"misspelling": "ចំបង",
+"correction": "ចម្បង",
+"sessions": 23,
+"clients": 23
+},
+{
+"misspelling": "សំនួរ",
+"correction": "សំណួរ",
+"sessions": 23,
+"clients": 21
+},
+{
+"misspelling": "សមុទ្យ",
+"correction": "សមុទ្រ",
+"sessions": 23,
+"clients": 21
+},
+{
+"misspelling": "រិត",
+"correction": "រឹត",
+"sessions": 23,
+"clients": 20
+},
+{
+"misspelling": "សក្តិសម",
+"correction": "ស័ក្ដិសម",
+"sessions": 22,
+"clients": 22
+},
+{
+"misspelling": "វេទិការ",
+"correction": "វេទិកា",
+"sessions": 22,
+"clients": 21
+},
+{
+"misspelling": "ស្មគ្រ",
+"correction": "ស្ម័គ្រ",
+"sessions": 22,
+"clients": 22
+},
+{
+"misspelling": "សោភ័ណភាព",
+"correction": "សោភណភាព",
+"sessions": 21,
+"clients": 20
+},
+{
+"misspelling": "ឳកាស",
+"correction": "ឱកាស",
+"sessions": 21,
+"clients": 20
+},
+{
+"misspelling": "វេណ",
+"correction": "វេន",
+"sessions": 21,
+"clients": 21
+},
+{
+"misspelling": "ប្រសិទ្ធិភាព",
+"correction": "ប្រសិទ្ធភាព",
+"sessions": 21,
+"clients": 21
+},
+{
+"misspelling": "កំឡុង",
+"correction": "អំឡុង",
+"sessions": 21,
+"clients": 19
+},
+{
+"misspelling": "ចរាចរណ",
+"correction": "ចរាចរ",
+"sessions": 21,
+"clients": 20
+},
+{
+"misspelling": "ពិសោធន",
+"correction": "ពិសោធ",
+"sessions": 21,
+"clients": 21
+},
+{
+"misspelling": "ច័ន្ទ",
+"correction": "ចន្ទ",
+"sessions": 21,
+"clients": 21
+},
+{
+"misspelling": "កំពង",
+"correction": "កំពុង",
+"sessions": 20,
+"clients": 18
+},
+{
+"misspelling": "ឥរិយាបទ",
+"correction": "ឥរិយាបថ",
+"sessions": 20,
+"clients": 20
+},
+{
+"misspelling": "សិក",
+"correction": "សឹក",
+"sessions": 20,
+"clients": 20
+},
+{
+"misspelling": "រយ៖",
+"correction": "រយៈ",
+"sessions": 20,
+"clients": 19
+},
+{
+"misspelling": "ក្រឡែក",
+"correction": "ក្រឡេក",
+"sessions": 20,
+"clients": 20
+},
+{
+"misspelling": "ដីការ",
+"correction": "ដីកា",
+"sessions": 20,
+"clients": 19
+},
+{
+"misspelling": "ទំពារ",
+"correction": "ទំពា",
+"sessions": 20,
+"clients": 18
+},
+{
+"misspelling": "សុច្ចរិត",
+"correction": "សុចរិត",
+"sessions": 20,
+"clients": 20
+},
+{
+"misspelling": "ភ្លេត",
+"correction": "ភ្លែត",
+"sessions": 20,
+"clients": 18
+},
+{
+"misspelling": "និយោជិក",
+"correction": "និយោជិត",
+"sessions": 19,
+"clients": 19
+},
+{
+"misspelling": "តំឡើង",
+"correction": "ដំឡើង",
+"sessions": 19,
+"clients": 19
+},
+{
+"misspelling": "គ្រិច",
+"correction": "គ្រេច",
+"sessions": 19,
+"clients": 18
+},
+{
+"misspelling": "កម្ម៉ង",
+"correction": "កុម៉្មង់",
+"sessions": 19,
+"clients": 17
+},
+{
+"misspelling": "គម្រាម",
+"correction": "គំរាម",
+"sessions": 18,
+"clients": 16
+},
+{
+"misspelling": "បារម្មណ",
+"correction": "បារម្ភ",
+"sessions": 18,
+"clients": 18
+},
+{
+"misspelling": "កំសាន្ត",
+"correction": "កម្សាន្ត",
+"sessions": 18,
+"clients": 16
+},
+{
+"misspelling": "មិត្តភ",
+"correction": "មិត្ត",
+"sessions": 18,
+"clients": 18
+},
+{
+"misspelling": "ប្រគួត",
+"correction": "ប្រកួត",
+"sessions": 18,
+"clients": 18
+},
+{
+"misspelling": "អង្សារ",
+"correction": "អង្សា",
+"sessions": 18,
+"clients": 17
+},
+{
+"misspelling": "ត្រលប",
+"correction": "ត្រឡប់",
+"sessions": 18,
+"clients": 16
+},
+{
+"misspelling": "សង្ហារឹម",
+"correction": "សង្ហារិម",
+"sessions": 18,
+"clients": 18
+},
+{
+"misspelling": "សំន",
+"correction": "សំណើ",
+"sessions": 18,
+"clients": 16
+},
+{
+"misspelling": "ឯការ",
+"correction": "ឯកា",
+"sessions": 18,
+"clients": 17
+},
+{
+"misspelling": "ក្លឹប",
+"correction": "ក្លិប",
+"sessions": 17,
+"clients": 14
+},
+{
+"misspelling": "លិប",
+"correction": "លឹប",
+"sessions": 17,
+"clients": 13
+},
+{
+"misspelling": "ស្រលាញ",
+"correction": "ស្រឡាញ់",
+"sessions": 17,
+"clients": 16
+},
+{
+"misspelling": "ពិដាន",
+"correction": "ពិតាន",
+"sessions": 17,
+"clients": 16
+},
+{
+"misspelling": "ចំងាយ",
+"correction": "ចម្ងាយ",
+"sessions": 17,
+"clients": 15
+},
+{
+"misspelling": "ប្រសារ",
+"correction": "ប្រសា",
+"sessions": 17,
+"clients": 16
+},
+{
+"misspelling": "ចំការ",
+"correction": "ចម្ការ",
+"sessions": 17,
+"clients": 17
+},
+{
+"misspelling": "សុក្រិត",
+"correction": "សុក្រឹត",
+"sessions": 17,
+"clients": 15
+},
+{
+"misspelling": "ហឹល",
+"correction": "ហឹរ",
+"sessions": 17,
+"clients": 17
+},
+{
+"misspelling": "និយាមការ",
+"correction": "និយាមកា",
+"sessions": 17,
+"clients": 16
+},
+{
+"misspelling": "ធុរេន",
+"correction": "ទុរេន",
+"sessions": 17,
+"clients": 16
+},
+{
+"misspelling": "គង្គារ",
+"correction": "គង្គា",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "អភព្វ",
+"correction": "អភ័ព្វ",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "ការដូរ",
+"correction": "កាដូ",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "គំរោង",
+"correction": "គម្រោង",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "ចំនាយ",
+"correction": "ចំណាយ",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "ឆ័ត្រ",
+"correction": "ឆត្រ",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "ដដែរ",
+"correction": "ដដែល",
+"sessions": 16,
+"clients": 14
+},
+{
+"misspelling": "អតិត",
+"correction": "អតីត",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "សម្រាច",
+"correction": "សម្រេច",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "វិរ",
+"correction": "វីរ",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "សមញ្ញ",
+"correction": "សាមញ្ញ",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "ភាស",
+"correction": "ភៀស",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "ប្រសូត្រ",
+"correction": "ប្រសូត",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "ត្រគៀក",
+"correction": "ត្រគាក",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "រវៀង",
+"correction": "រវាង",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "អញ្ចើញ",
+"correction": "អញ្ជើញ",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "ពត៌មាន",
+"correction": "ព័ត៌មាន",
+"sessions": 16,
+"clients": 14
+},
+{
+"misspelling": "ធ្នូរ",
+"correction": "ធ្នូ",
+"sessions": 16,
+"clients": 15
+},
+{
+"misspelling": "អំពើរ",
+"correction": "អំពើ",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "នឹងនរ",
+"correction": "នឹងន",
+"sessions": 16,
+"clients": 16
+},
+{
+"misspelling": "កេងប្រវញ្ច",
+"correction": "កេងប្រវ័ញ្ច",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "សុនខ",
+"correction": "សុនក",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "អនុមត",
+"correction": "អនុម័ត",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "អវសាន្ត",
+"correction": "អវសាន",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "សាម្គ",
+"correction": "សាមគ្គី",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "ស្រល",
+"correction": "ស្រឡះ",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "អាចន",
+"correction": "អាចម៍",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "សិទ្ថ",
+"correction": "សិទ្ធិ",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "សសើរ",
+"correction": "សរសើរ",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "ពូកែរ",
+"correction": "ពូកែ",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "ស្នោរ",
+"correction": "ស្នោ",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "លក្ខខ័ណ្ឌ",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "គំរប",
+"correction": "គម្រប",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "ដោះសារ",
+"correction": "ដោះសា",
+"sessions": 15,
+"clients": 13
+},
+{
+"misspelling": "ដំលើង",
+"correction": "ដំឡើង",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "ផ្ការ",
+"correction": "ផ្កា",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "វិវត្តន",
+"correction": "វិវត្ត",
+"sessions": 15,
+"clients": 14
+},
+{
+"misspelling": "ពិភាក្សារ",
+"correction": "ពិភាក្សា",
+"sessions": 15,
+"clients": 15
+},
+{
+"misspelling": "បញ្ជេញ",
+"correction": "បញ្ចេញ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "រពិស",
+"correction": "រពឹស",
+"sessions": 14,
+"clients": 11
+},
+{
+"misspelling": "ហិរ",
+"correction": "ហិល",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "បំពេរ",
+"correction": "បំពេ",
+"sessions": 14,
+"clients": 12
+},
+{
+"misspelling": "សាគុណ",
+"correction": "សគុណ",
+"sessions": 14,
+"clients": 13
+},
+{
+"misspelling": "បញ្ជ",
+"correction": "បញ្ច",
+"sessions": 14,
+"clients": 12
+},
+{
+"misspelling": "ឲ្យ",
+"correction": "ឱ្យ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "អស្រ័យ",
+"correction": "អាស្រ័យ",
+"sessions": 14,
+"clients": 13
+},
+{
+"misspelling": "ប៊ិច",
+"correction": "បិច",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "ដឹត",
+"correction": "ដិត",
+"sessions": 14,
+"clients": 12
+},
+{
+"misspelling": "សិទ្ទ",
+"correction": "សិទ្ធិ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "ជំហ៊ាន",
+"correction": "ជំហាន",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "អាជីប",
+"correction": "អាជីព",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "រត្ន",
+"correction": "រ័ត្ន",
+"sessions": 14,
+"clients": 11
+},
+{
+"misspelling": "សតវត្សរ",
+"correction": "សតវត្ស",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "អណត្ត",
+"correction": "អាណត្តិ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "អភិវឍ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "ប្រលាក",
+"correction": "ប្រឡាក់",
+"sessions": 14,
+"clients": 10
+},
+{
+"misspelling": "វិនិយោក",
+"correction": "វិនិយោគ",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "កឹប",
+"correction": "កិប",
+"sessions": 14,
+"clients": 14
+},
+{
+"misspelling": "អាជ្ញាប័ណ្ណ",
+"correction": "អាជ្ញាបណ្ណ",
+"sessions": 14,
+"clients": 11
+},
+{
+"misspelling": "កំលាំង",
+"correction": "កម្លាំង",
+"sessions": 13,
+"clients": 12
+},
+{
+"misspelling": "បន្ទោរ",
+"correction": "បន្ទោ",
+"sessions": 13,
+"clients": 10
+},
+{
+"misspelling": "បដិសេដ",
+"correction": "បដិសេធ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "លំនៅដ្ឋាន",
+"correction": "លំនៅឋាន",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "វិច្ឆិការ",
+"correction": "វិច្ឆិកា",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "ការដ",
+"correction": "កាដូ",
+"sessions": 13,
+"clients": 11
+},
+{
+"misspelling": "ផ្គូរផ្គង",
+"correction": "ផ្គូផ្គង",
+"sessions": 13,
+"clients": 12
+},
+{
+"misspelling": "ខ្សែរ",
+"correction": "ខ្សែក",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "រដ្ធ",
+"correction": "រដ្ឋ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "រុន្ធ",
+"correction": "រន្ធ",
+"sessions": 13,
+"clients": 11
+},
+{
+"misspelling": "សោភ័ណ្ឌ",
+"correction": "សោភ័ណ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "រង្គើរ",
+"correction": "រង្គើ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "កំទេច",
+"correction": "កម្ទេច",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "អសុរស",
+"correction": "អសុរ",
+"sessions": 13,
+"clients": 11
+},
+{
+"misspelling": "កូនប្រសារ",
+"correction": "កូនប្រសា",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "សម្បុល",
+"correction": "សម្បុរ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "ទន្លេរ",
+"correction": "ទន្លេ",
+"sessions": 13,
+"clients": 12
+},
+{
+"misspelling": "កំណែរ",
+"correction": "កំណែ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "ពេជ្យ",
+"correction": "ពេជ្រ",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "វិញ្ញាន",
+"correction": "វិញ្ញាណ",
+"sessions": 13,
+"clients": 11
+},
+{
+"misspelling": "និយោជិក",
+"correction": "និយោជក",
+"sessions": 13,
+"clients": 13
+},
+{
+"misspelling": "ទ្វេដង",
+"correction": "ទ្វេ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ឧបត្ថម្ផ",
+"correction": "ឧបត្ថម្ភ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "វិញ្ញាណខ",
+"correction": "វិញ្ញាណ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "តឹងរឹង",
+"correction": "តឹងរ៉ឹង",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "វិជ្ច",
+"correction": "វិជ្ជា",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ម៉ដ",
+"correction": "ម៉ត់",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "ម្យាង",
+"correction": "ម្យ៉ាង",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ប្រទក្សិន",
+"correction": "ប្រទក្សិណ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "អស័យដ្ឋាន",
+"correction": "អាសយដ្ឋាន",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "សមុត្រ",
+"correction": "សមុទ្រ",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "សតវត្ត",
+"correction": "សតវត្ស",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ក្តិប",
+"correction": "ក្ដឹប",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "កម្មពារ",
+"correction": "កម្មពៀរ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "អនុញាត",
+"correction": "អនុញ្ញាត",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ចង្អុរ",
+"correction": "ចង្អុល",
+"sessions": 12,
+"clients": 10
+},
+{
+"misspelling": "គុជ",
+"correction": "គជ់",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "អង្គុញ",
+"correction": "អង្គញ់",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ស័ក្ត",
+"correction": "សក្ដិ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ជញ្ចាំង",
+"correction": "ជញ្ជាំង",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "ពិនិត្រ",
+"correction": "ពិនិត្យ",
+"sessions": 12,
+"clients": 10
+},
+{
+"misspelling": "សំលឹង",
+"correction": "សម្លឹង",
+"sessions": 12,
+"clients": 10
+},
+{
+"misspelling": "សោមន្ស",
+"correction": "សោមនស្ស",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "គំរិល",
+"correction": "គំរឹល",
+"sessions": 12,
+"clients": 7
+},
+{
+"misspelling": "វិកយបត្រ",
+"correction": "វិក្កយបត្រ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ទទូល",
+"correction": "ទទួល",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "គុណវុឌ្ឋ",
+"correction": "គុណវុឌ្ឍិ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ចំហ៊ុយ",
+"correction": "ចំហុយ",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "ខ្ទៀត",
+"correction": "ខ្ទាត",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "នាក",
+"correction": "នាគ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ពង្រៀង",
+"correction": "ពង្រាង",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "ចរិយាធម",
+"correction": "ចរិយា",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "ពាក្រ",
+"correction": "ពាក្យ",
+"sessions": 12,
+"clients": 11
+},
+{
+"misspelling": "និសិត",
+"correction": "និស្សិត",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "សិល",
+"correction": "សីល",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "សម្ថភាព",
+"correction": "សមត្ថភាព",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "សុភាពរាបសារ",
+"correction": "សុភាពរាបសា",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "វឌ្ឋ",
+"correction": "វឌ្ឍន",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "សង្ខាង",
+"correction": "សងខាង",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "អក្រ",
+"correction": "អក្សរ",
+"sessions": 12,
+"clients": 12
+},
+{
+"misspelling": "រវាស",
+"correction": "រវៀស",
+"sessions": 11,
+"clients": 9
+},
+{
+"misspelling": "ចំលើយ",
+"correction": "ចម្លើយ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ទូរទាត",
+"correction": "ទូទាត់",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "សោភណ",
+"correction": "សោភ័ណ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ដង្ហើយ",
+"correction": "ដង្ហោយ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "បញ្ញាវន្ត",
+"correction": "បញ្ញវន្ត",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "ប្រឹក្សារ",
+"correction": "ប្រឹក្សា",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "បំលែង",
+"correction": "បម្លែង",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "អក្ខរាវ",
+"correction": "អក្ខរា",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ឈ្លៀត",
+"correction": "ឆ្លៀត",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "រអារ",
+"correction": "រអា",
+"sessions": 11,
+"clients": 7
+},
+{
+"misspelling": "វិនិយោគទ",
+"correction": "វិនិយោគ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "សមរ្យ",
+"correction": "សមរម្យ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "បញ្ជូល",
+"correction": "បញ្ចូល",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "កង្ហាល",
+"correction": "កង្ហារ",
+"sessions": 11,
+"clients": 8
+},
+{
+"misspelling": "ប្រណត",
+"correction": "ប្រណីត",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "សន្ន",
+"correction": "សន្មត",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "បំនិន",
+"correction": "បំណិន",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ផ្សះផ្សារ",
+"correction": "ផ្សះផ្សា",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "លាយលក្ខណ៍អ",
+"correction": "លាយលក្ខណ៍",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "សម្ថ",
+"correction": "សមត្ថ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ជ្រុញ",
+"correction": "ជ្រញ់",
+"sessions": 11,
+"clients": 7
+},
+{
+"misspelling": "បោះពុម្ភ",
+"correction": "បោះពុម្ព",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ប្រព្រឹត្តកម្ម",
+"correction": "ប្រព្រឹត្តិកម្ម",
+"sessions": 11,
+"clients": 7
+},
+{
+"misspelling": "សេប",
+"correction": "សេព",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ទិន្ន័យ",
+"correction": "ទិន្នន័យ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ប្រញ៉ាប",
+"correction": "ប្រញាប់",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ក្រលែក",
+"correction": "ក្រឡេក",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ឬទ្ធ",
+"correction": "ឫទ្ធិ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ចំអិន",
+"correction": "ចម្អិន",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "អាធ្យាស្រ័យ",
+"correction": "អធ្យាស្រ័យ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "បញ្ជៀស",
+"correction": "បញ្ចៀស",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ខ្សិប",
+"correction": "ខ្សឹប",
+"sessions": 11,
+"clients": 9
+},
+{
+"misspelling": "អម្រិត",
+"correction": "អម្រឹត",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "វៀស",
+"correction": "វាស",
+"sessions": 11,
+"clients": 8
+},
+{
+"misspelling": "បំរុង",
+"correction": "បម្រុង",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ប្រារព្វ",
+"correction": "ប្រារព្ធ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "អង្ការ",
+"correction": "អង្គការ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ចំលង",
+"correction": "ចម្លង",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "ច្រឡើម",
+"correction": "ច្រឡឺម",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "គង្ក",
+"correction": "គង្គា",
+"sessions": 11,
+"clients": 10
+},
+{
+"misspelling": "ចង្ក្រាន្ត",
+"correction": "ចង្ក្រាន",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "កូនសោរ",
+"correction": "កូនសោ",
+"sessions": 11,
+"clients": 11
+},
+{
+"misspelling": "អេឡិចត្រូនិច",
+"correction": "អេឡិចត្រូនិក",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បង្អុល",
+"correction": "បង្អុរ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ពាក្យព",
+"correction": "ពាក្យ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "លិឌ",
+"correction": "លិឍ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បម្រើរ",
+"correction": "បម្រើ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "រាបសារ",
+"correction": "រាបសា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ការណ",
+"correction": "ការ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ស្កេន",
+"correction": "ស្គែន",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ចំនោម",
+"correction": "ចំណោម",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បារម្ផ",
+"correction": "បារម្ភ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បថម",
+"correction": "បឋម",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "អនុមត្ត",
+"correction": "អនុម័ត",
+"sessions": 10,
+"clients": 7
+},
+{
+"misspelling": "គុម្ភ",
+"correction": "គុម្ព",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "សង្ខែប",
+"correction": "សង្ខេប",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "មោទភាព",
+"correction": "មោទនភាព",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បំពុង",
+"correction": "បំពង់",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "អំពីរ",
+"correction": "អំពី",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ប្រហេស",
+"correction": "ប្រហែស",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "វស្សារ",
+"correction": "វស្សា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បារម្ភណ",
+"correction": "បារម្ភ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "រំឮ",
+"correction": "រំឭក",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ផ្គូរ",
+"correction": "ផ្គូ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ជំអ",
+"correction": "ជំងឺ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ពណឥ",
+"correction": "ពណ៌",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "សច្ចារ",
+"correction": "សច្ចា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ថ្មរ",
+"correction": "ថ្ម",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ធានារ",
+"correction": "ធានា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "អាគមន",
+"correction": "អាគម",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "សេដ្ធ",
+"correction": "សេដ្ឋី",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "ឧទិស",
+"correction": "ឧទ្ទិស",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បញ្ជួន",
+"correction": "បញ្ជូន",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "បស្ចឹម",
+"correction": "បស្ចិម",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បរិយាប័ន្ន",
+"correction": "បរិយាបន្ន",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ឫកពារ",
+"correction": "ឫកពា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ចរិយាធ",
+"correction": "ចរិយា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ហូរហែរ",
+"correction": "ហូរហែ",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "នឺង",
+"correction": "នឹង",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ឧបសគ្ក",
+"correction": "ឧបសគ្គ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ជើងសារ",
+"correction": "ជើងសា",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ពុំងារ",
+"correction": "ពុំងា",
+"sessions": 10,
+"clients": 8
+},
+{
+"misspelling": "ទាហ៊ាន",
+"correction": "ទាហាន",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ផាសុខ",
+"correction": "ផាសុក",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បន្លារ",
+"correction": "បន្លា",
+"sessions": 10,
+"clients": 8
+},
+{
+"misspelling": "ដឡើង",
+"correction": "ដំឡើង",
+"sessions": 10,
+"clients": 9
+},
+{
+"misspelling": "សំពាធ",
+"correction": "សម្ពាធ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ឪវាទ",
+"correction": "ឱវាទ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "បរវ",
+"correction": "បវរ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "វីរកង",
+"correction": "វីរ",
+"sessions": 10,
+"clients": 10
+},
+{
+"misspelling": "ត្រកៀក",
+"correction": "ត្រគាក",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ទូរទាំង",
+"correction": "ទូទាំង",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "សញ្ចឹង",
+"correction": "សញ្ជឹង",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ឪកាស",
+"correction": "កាស",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ជម្រិត",
+"correction": "ជំរិត",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ឆន្ទ៖",
+"correction": "ឆន្ទៈ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "អឡុង",
+"correction": "អំឡុង",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ព៌ណ",
+"correction": "ពណ៌",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "កោសិការ",
+"correction": "កោសិកា",
+"sessions": 9,
+"clients": 7
+},
+{
+"misspelling": "កំនើន",
+"correction": "កំណើន",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "រឮក",
+"correction": "រឭក",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ចម្បែង",
+"correction": "ចំបែង",
+"sessions": 9,
+"clients": 6
+},
+{
+"misspelling": "ញាំង",
+"correction": "ញ៉ាំង",
+"sessions": 9,
+"clients": 7
+},
+{
+"misspelling": "ម៉េស",
+"correction": "មេស",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្វ័យ",
+"correction": "ស្វយ័ត",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្វ័យត",
+"correction": "ស្វយ័ត",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ឪ្យ",
+"correction": "ឱ្យ",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ស័ក្តសម",
+"correction": "ស័ក្ដិសម",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "បន្លែរ",
+"correction": "បន្លែ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "សារទ",
+"correction": "សាទរ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្នើស",
+"correction": "ស្នើ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "បៀវត្សរ",
+"correction": "បៀវត្ស",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ឧកញ្ញ",
+"correction": "ឧកញ៉ា",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "អន្តកម្ម",
+"correction": "អន្តរកម្ម",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "កាងារ",
+"correction": "ការងារ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ក្របខណ្ឌ",
+"correction": "ក្របខ័ណ្ឌ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្រម័យ",
+"correction": "ស្រមៃ",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "អការ",
+"correction": "អាការៈ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ឡុង",
+"correction": "អំឡុង",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ចំរៀង",
+"correction": "ចម្រៀង",
+"sessions": 9,
+"clients": 6
+},
+{
+"misspelling": "កូលាប",
+"correction": "កុលាប",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "តម្លើង",
+"correction": "តម្កើង",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "កេរ្ត",
+"correction": "កេរ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "អជ្ញាធរ",
+"correction": "អាជ្ញាធរ",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ខ្លូន",
+"correction": "ខ្លួន",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ខ្លិន",
+"correction": "ក្លិន",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "កំភ្លៀង",
+"correction": "កំផ្លៀង",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "អនែក",
+"correction": "អនេក",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "សិទ្ថ",
+"correction": "សិទ្ធ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "មេច",
+"correction": "ម៉េច",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "សមាច",
+"correction": "សមាជ",
+"sessions": 9,
+"clients": 7
+},
+{
+"misspelling": "សាកសម",
+"correction": "សាក",
+"sessions": 9,
+"clients": 8
+},
+{
+"misspelling": "ចំរើន",
+"correction": "ចម្រើន",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ធូក",
+"correction": "ធូប",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "វិក្កយប័ត្រ",
+"correction": "វិក្កយបត្រ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "កល្យាន",
+"correction": "កល្យាណ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ប្រសព",
+"correction": "ប្រសប់",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ប្រាកត",
+"correction": "ប្រាកដ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្ម",
+"correction": "ស្នើ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ពាណិជ្ជករ",
+"correction": "ពាណិជ្ជការ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ប្រើរ",
+"correction": "ប្រើ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "បញ្ញើរ",
+"correction": "បញ្ញើ",
+"sessions": 9,
+"clients": 9
+},
+{
+"misspelling": "ស្កែន",
+"correction": "ស្គែន",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "គតិយុទ្ធ",
+"correction": "គតិយុត្ត",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សួរស្ត",
+"correction": "សួស្ដី",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "កំរាល",
+"correction": "កម្រាល",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ភារៈកិច្ច",
+"correction": "ភារកិច្ច",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ប្រសិទ្ថ",
+"correction": "ប្រសិទ្ធ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ក្លឹន",
+"correction": "ក្លិន",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ផ្ង",
+"correction": "ផ្ញើ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "កំប្លេរ",
+"correction": "កំប្លេ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "គំនៀប",
+"correction": "គំនាប",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "អភិវឌ្ខ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ជំរក",
+"correction": "ជម្រក",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សំភារ",
+"correction": "សម្ភារ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "សំណរ",
+"correction": "សំណ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "អ៊ូរ",
+"correction": "អ៊ូអរ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "អង្គែរ",
+"correction": "អង្គែ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ចំណេះដ",
+"correction": "ចំណេះ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ដំបូន្ន",
+"correction": "ដំបូន្មាន",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ស្ថេរ",
+"correction": "ស្ថិរ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "សន្និបាទ",
+"correction": "សន្និបាត",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ដង្វាយ",
+"correction": "តង្វាយ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "ចង្វារ",
+"correction": "ចង្វា",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សាហាយ",
+"correction": "សហាយ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "ចម្អក",
+"correction": "ចំអក",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "សហគម",
+"correction": "សមាគម",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ជូប",
+"correction": "ជួប",
+"sessions": 8,
+"clients": 5
+},
+{
+"misspelling": "បណ្តាសារ",
+"correction": "បណ្ដាសា",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សទ្ធារ",
+"correction": "សទ្ធា",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ប៉ូលីស",
+"correction": "ប៉ូលិស",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "គ្រឺម",
+"correction": "គ្រើម",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "វិជ្ជាមាន",
+"correction": "វិជ្ជមាន",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "ទមិល",
+"correction": "ទមិឡ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ភ្លើរ",
+"correction": "ភ្លើ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "បន្ទិច",
+"correction": "បន្តិច",
+"sessions": 8,
+"clients": 6
+},
+{
+"misspelling": "ព្យាបាត",
+"correction": "ព្យាបាទ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "អំណួត",
+"correction": "អំនួត",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "កម្ររ",
+"correction": "កម្រ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ពន្លេច",
+"correction": "ពន្លិច",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "អាសោច",
+"correction": "អសោច",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ភ័ណ្ឌ",
+"correction": "ភណ្ឌ",
+"sessions": 8,
+"clients": 6
+},
+{
+"misspelling": "ពុទ្ធពរ",
+"correction": "ពុទ្ធ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ល័ក្ខខណ្ឌ",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សន្តិភាប",
+"correction": "សន្តិភាព",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សក្តាន",
+"correction": "សក្ដា",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ប្រល",
+"correction": "ប្រឡង",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "បញ្ញវ័ន្ត",
+"correction": "បញ្ញវន្ត",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "ចិរភាព",
+"correction": "ចីរភាព",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ដំនើរ",
+"correction": "ដំណើរ",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "សណ្ធាន",
+"correction": "សណ្ឋាន",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "នឹហ",
+"correction": "នឹង",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "កិត្តយស",
+"correction": "កិត្តិយស",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "អក្ស",
+"correction": "អ័ក្ស",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "គេចវេស",
+"correction": "គេចវេះ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "បញ្ជ្រៀប",
+"correction": "បញ្ជ្រាប",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "សំរាប",
+"correction": "សំរាម",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ខ្ទិច",
+"correction": "ខ្ទេច",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "បំរាម",
+"correction": "បម្រាម",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ប្រមាន",
+"correction": "ប្រមាណ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "កម្ទិច",
+"correction": "កម្ទេច",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "បញ្ជប",
+"correction": "បញ្ចប់",
+"sessions": 8,
+"clients": 7
+},
+{
+"misspelling": "បីសាច",
+"correction": "បិសាច",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ចរិក",
+"correction": "ចារិក",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ជួក",
+"correction": "ជក់",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "ម្រឹក",
+"correction": "ម្រឹគ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "លក្ខខណ្ណ",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "វិក័យបត្រ",
+"correction": "វិក្កយបត្រ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "បញ្ជ្រាស",
+"correction": "បញ្ច្រាស",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "លិត",
+"correction": "លិឍ",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សប្បុរសជន",
+"correction": "សប្បុរស",
+"sessions": 8,
+"clients": 8
+},
+{
+"misspelling": "សន្យារ",
+"correction": "សន្យា",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បំម្លែង",
+"correction": "បម្លែង",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "បញ្ចាក",
+"correction": "បញ្ជាក់",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ប្រវិត្ត",
+"correction": "ប្រវត្តិ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លក្ខខណ្ធ",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បល្ល័ង្គ",
+"correction": "បល្ល័ង្ក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សង្គតិភ",
+"correction": "សង្គតិ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ធ្វើរ",
+"correction": "ធ្វើ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "មីសួរ",
+"correction": "មីសួ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "អគ្គីភ័យ",
+"correction": "អគ្គិភ័យ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "អសន្ន",
+"correction": "អាសន្ន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "វិញ្ញាបនប័ត្រ",
+"correction": "វិញ្ញាបនបត្រ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ព្រឹត្តិការណ",
+"correction": "ព្រឹត្តិការ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សម្ភស្ស",
+"correction": "សម្ផស្ស",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អនុស្សារណ",
+"correction": "អនុស្សរណៈ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ដំឡើថ",
+"correction": "ដំឡើង",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "រំឮក",
+"correction": "រំឭក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បន្លឺរ",
+"correction": "បន្លឺ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "គំណិត",
+"correction": "គំនិត",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "សេដ្ថ",
+"correction": "សេដ្ឋី",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ជំរើស",
+"correction": "ជម្រើស",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លក្ខន",
+"correction": "លក្ខណ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឧស្មន",
+"correction": "ឧស្ម័ន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បរិស័ទ្ធ",
+"correction": "បរិស័ទ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "បរិបត",
+"correction": "បរិបទ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សមាជិការ",
+"correction": "សមាជិកា",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លក្ខ័ណ",
+"correction": "លក្ខណ",
+"sessions": 7,
+"clients": 5
+},
+{
+"misspelling": "ជលភ",
+"correction": "ជលផល",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ព្រះបាត",
+"correction": "ព្រះបាទ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ផ្អិប",
+"correction": "ផ្អឹប",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ម៉ត",
+"correction": "ម៉ដ្ដ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឯកក",
+"correction": "ឯកា",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សន្ទាន",
+"correction": "សន្ទនា",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ភ្លែក",
+"correction": "ប្លែក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "រទេស",
+"correction": "រទេះ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ហ្និង",
+"correction": "ហ្នឹង",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "មូលដ្ឋានគ",
+"correction": "មូលដ្ឋាន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ពណឲ",
+"correction": "ពណ៌",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ផែនការណ",
+"correction": "ផែនការ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ដំណាង",
+"correction": "តំណាង",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ពាណិជ្ជក",
+"correction": "ពាណិជ្ជ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ផលបត្រ",
+"correction": "ផលប័ត្រ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ធ្មិច",
+"correction": "ធ្មេច",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លាព",
+"correction": "លាភ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ស្រាច",
+"correction": "ស្រេច",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សទ្ថ",
+"correction": "សទ្ធា",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ទូរទឹកកក",
+"correction": "ទូទឹកកក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លក្ខណ្ឌ",
+"correction": "លក្ខណ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ព្រលែង",
+"correction": "ប្រលែង",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "តំរូវ",
+"correction": "តម្រូវ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "អរូបីយ",
+"correction": "អរូបី",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សុខដម",
+"correction": "សុខដុម",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អំឡុងព",
+"correction": "អំឡុង",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លុញ",
+"correction": "លញ់",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ស្ថាប័ណ",
+"correction": "ស្ថាប័ន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សង្គេត",
+"correction": "សង្កេត",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឳពុក",
+"correction": "ឪពុក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឧស្សារ",
+"correction": "ឧស្សាហ៍",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ទស្សន៖",
+"correction": "ទស្សន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "គិច",
+"correction": "គេច",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ចក្រវាឡ",
+"correction": "ចក្រវាល",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បរិច្ចាក",
+"correction": "បរិច្ចាគ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "មុន្ន",
+"correction": "មុនី",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អន្លើរ",
+"correction": "អន្លើ",
+"sessions": 7,
+"clients": 5
+},
+{
+"misspelling": "ល័ក្ខ",
+"correction": "ល័ក្ដ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "និមួយ",
+"correction": "នីមួយៗ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លទ្ធិភាព",
+"correction": "លទ្ធភាព",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ទុប",
+"correction": "ទប់",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "សត្ស",
+"correction": "សតវត្ស",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឥន្ទ្រីយ",
+"correction": "ឥន្ទ្រិយ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ប្រលិត",
+"correction": "ព្រលិត",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "សេដ្ធកិច្ច",
+"correction": "សេដ្ឋកិច្ច",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ជម្រុស",
+"correction": "ជម្រុះ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "អានាម័យ",
+"correction": "អនាម័យ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ឥរិយាបធ",
+"correction": "ឥរិយាបថ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សុចត",
+"correction": "សុចរិត",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ភស្តុភ",
+"correction": "ភស្តុ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អគិត",
+"correction": "អគតិ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បង្គប",
+"correction": "បង្គាប់",
+"sessions": 7,
+"clients": 5
+},
+{
+"misspelling": "ក្រោថ",
+"correction": "ក្រោធ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "លាយល",
+"correction": "លាយឡំ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "និហ",
+"correction": "និង",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ឧសថ",
+"correction": "ឱសថ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ប្រមាន",
+"correction": "ព្រមាន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ប្រពៃន",
+"correction": "ប្រពៃណី",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "រំភើព",
+"correction": "រំភើប",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ចារ្យ",
+"correction": "ចារ",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ស្បត",
+"correction": "ស្បថ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សម្បូូរ",
+"correction": "សម្បូរ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "វ័ត",
+"correction": "វ័ធ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សុចរិក",
+"correction": "សុចរិត",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ហ៊ុយ",
+"correction": "ហុយ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ដង្កៀប",
+"correction": "តង្កៀប",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ទុច",
+"correction": "ទច់",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "សម្ភោត",
+"correction": "សម្ពោធ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អញ្ញ",
+"correction": "អញ្ជើញ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ភ្នេក",
+"correction": "ភ្នែក",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ចំនែក",
+"correction": "ចំណែក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ប្រសិទ្ធភាណ",
+"correction": "ប្រសិទ្ធភាព",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សក្តិសម",
+"correction": "សក្ដិ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ទសន",
+"correction": "ទស្សន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "រំឮក",
+"correction": "រំលឹក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បញ្ចីរ",
+"correction": "បញ្ជី",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "សាធារណ៖",
+"correction": "សាធារណៈ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ផ្អើរ",
+"correction": "ផ្អើល",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "លម្ង",
+"correction": "លម្អ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "វេន្ត",
+"correction": "វេន",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ភេសជ្ជ៖",
+"correction": "ភេសជ្ជៈ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បណ្ត",
+"correction": "បណ្ឌិត",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "បងក",
+"correction": "បង្ក",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "អាស្រយ",
+"correction": "អាស្រ័យ",
+"sessions": 7,
+"clients": 7
+},
+{
+"misspelling": "ទម្រុង",
+"correction": "ទម្រង់",
+"sessions": 7,
+"clients": 6
+},
+{
+"misspelling": "ខ្លាំងក",
+"correction": "ខ្លាំង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ករសាង",
+"correction": "កសាង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សំយោក",
+"correction": "សំយោគ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ញ៉ែក",
+"correction": "ញែក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សមត្ថភាប",
+"correction": "សមត្ថភាព",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រសិទភាព",
+"correction": "ប្រសិទ្ធភាព",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រលាយ",
+"correction": "ប្រឡាយ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ដ៏រាប",
+"correction": "ដរាប",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ខ្លាំងខ",
+"correction": "ខ្លាំង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អ៊ីនធឺណេត",
+"correction": "អ៊ីនធឺណិត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ពិព័ណ",
+"correction": "ពិព័រណ៍",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ឯកោរ",
+"correction": "ឯកោ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ឯកត្ត",
+"correction": "ឯកតា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សំលាង",
+"correction": "សំលៀង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រម្យទម្យ",
+"correction": "រម្យទម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ជោជ័យ",
+"correction": "ជោគជ័យ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "កតព្វកិច្ច",
+"correction": "កាតព្វកិច្ច",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សុខមាលភាព",
+"correction": "សុខុមាលភាព",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រហាស",
+"correction": "រហ័ស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សីលធម្ម",
+"correction": "សីលធម៌",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "គុម",
+"correction": "គុំ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ពលីកម្ម",
+"correction": "ពលិកម្ម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ក្រលុក",
+"correction": "ក្រឡុក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "វិក្កបត្រ",
+"correction": "វិក្កយបត្រ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បង្វិច",
+"correction": "បង្វេច",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បេសសកម្ម",
+"correction": "បេសកកម្ម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "តម្កើន",
+"correction": "តម្កើង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ពុទ",
+"correction": "ពុត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សតវត្យ",
+"correction": "សតវត្ស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សមត្ត",
+"correction": "សមត្ថ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រម្ទម",
+"correction": "រមទម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រម្លែក",
+"correction": "រំលែក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សារទរ",
+"correction": "សាទរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អាថ",
+"correction": "អថ៌",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គៀប",
+"correction": "កៀប",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រថ្នូល",
+"correction": "ប្រផ្នូល",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បរិសុទ្ថ",
+"correction": "បរិសុទ្ធ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "មិត្តភក",
+"correction": "មិត្ត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ផ្លែក",
+"correction": "ប្លែក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អភិវឌ្ធ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រតិបត្តិក",
+"correction": "ប្រតិបត្តិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ស្ញើច",
+"correction": "ស្ងើច",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "បុរាន",
+"correction": "បុរាណ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "មមើរ",
+"correction": "មមើ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ស្តងដ",
+"correction": "ស្ដង់ដា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ខ្ចង",
+"correction": "ខ្យង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គ្រឹស",
+"correction": "គ្រឹះ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អធិកធ",
+"correction": "អធិកអធម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "វាយនភ័ណ្ឌ",
+"correction": "វាយនភណ្ឌ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បរិបូណ",
+"correction": "បរិបូរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ហិរញ្ញវត្ត",
+"correction": "ហិរញ្ញវត្ថុ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រន",
+"correction": "ប្រណី",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គំលាត",
+"correction": "គម្លាត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ទិវារ",
+"correction": "ទិវា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បាគ",
+"correction": "បារគូ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បាយអរ",
+"correction": "បាយអ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ញាត្ត",
+"correction": "ញាតិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សប្បរស",
+"correction": "សប្បុរស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សម្ត",
+"correction": "សមត្ថ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "លាផ",
+"correction": "លាភ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "លក្ច",
+"correction": "លក្ខ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ផ្ញល",
+"correction": "ផ្ញើ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សុវត្ត",
+"correction": "សុវត្ថិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ម្ល៉េស",
+"correction": "ម្ល៉េះ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "កាពិត",
+"correction": "ការពិត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សន្និសីត",
+"correction": "សន្និសីទ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រាដ",
+"correction": "ប្រាកដ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "តំបូង",
+"correction": "ដំបូង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សប្តារ",
+"correction": "សប្ដាហ៍",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សម្ពាត",
+"correction": "សម្ពាធ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អផ្សុុក",
+"correction": "អផ្សុក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ពុទ្ធព",
+"correction": "ពុទ្ធ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រាង្គកាយ",
+"correction": "រាងកាយ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អនុឡោម",
+"correction": "អនុលោម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បដិវត្តន",
+"correction": "បដិវត្ត",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រៀបរាង",
+"correction": "រៀបរៀង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អសុរស",
+"correction": "អសុរោះ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សន្ទានុក្រម",
+"correction": "សទ្ទានុក្រម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អាសន្ត",
+"correction": "អាសន្ន",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "មជ្ឈឹម",
+"correction": "មជ្ឈិម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បន្តើរ",
+"correction": "បណ្ដើរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បរិភោក",
+"correction": "បរិភោគ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បៀវត្ត",
+"correction": "បៀវត្ស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ផ្សាភ",
+"correction": "ផ្សា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ពិរ",
+"correction": "ពីរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "មរក",
+"correction": "មរតក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សាមគ្ក",
+"correction": "សាមគ្គី",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ល័ក្ក",
+"correction": "ល័ក្ដ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ស្រលូន",
+"correction": "ស្រឡូន",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ឧវាទ",
+"correction": "ឱវាទ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រសិទ្អ",
+"correction": "ប្រសិទ្ធ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ភាវនាធម",
+"correction": "ភាវនា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប៊ិស",
+"correction": "ប៊ិះ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "រេន",
+"correction": "ទុរេន",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អត្ថភាព",
+"correction": "អត្ថិភាព",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អភិវឌ្ឈ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សំឡេថ",
+"correction": "សំឡេង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ភ្ក",
+"correction": "ភ្លក់",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អង្គេត",
+"correction": "អង្កេត",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "អរូបិយ",
+"correction": "អរូបី",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ចំច",
+"correction": "ចំណុច",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ច្រឡម",
+"correction": "ច្រឡំ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ឧបទ្ទេស",
+"correction": "ឧបទេស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អត្តសញ្ញាណបណ្ណ",
+"correction": "អត្តសញ្ញាណប័ណ្ណ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "នាឡិការ",
+"correction": "នាឡិកា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អាស្ន",
+"correction": "អាសន្ន",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "មោឍ",
+"correction": "មោឃ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សំភាស",
+"correction": "សម្ភាស",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ស្រោចស្រប",
+"correction": "ស្រោចស្រព",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ចំនូល",
+"correction": "ចំណូល",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ជន្ន",
+"correction": "ជន្ម",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "យន្តការណ",
+"correction": "យន្តការ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "លិទ",
+"correction": "លិឍ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គណនីយ",
+"correction": "គណនី",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គណកម្មការ",
+"correction": "គណៈកម្មការ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "លោកីយ",
+"correction": "លោកិយ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "បរប",
+"correction": "បបរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សណ្តែកគ",
+"correction": "សណ្ដែក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ព្យូរ",
+"correction": "ព្យួរ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ខ្ជឹល",
+"correction": "ខ្ជិល",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ពុទ្ថ",
+"correction": "ពុទ្ធិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "កេរ្តិ៍អ",
+"correction": "កេរ្តិ៍",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "សម្លៀង",
+"correction": "សំលៀង",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "គ្នារ",
+"correction": "គ្នា",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ម្លឹង",
+"correction": "ម្ល៉ឹង",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ប្រពៃណីយ",
+"correction": "ប្រពៃណី",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "គុគ",
+"correction": "គុក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ចំណែកឯ",
+"correction": "ចំណែក",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "និក្ខេបទ",
+"correction": "និក្ខេបបទ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "ភួក",
+"correction": "ភក់",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "សក្ត",
+"correction": "ស័ក្ដិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អាការ៖",
+"correction": "អាការៈ",
+"sessions": 6,
+"clients": 5
+},
+{
+"misspelling": "សុផ",
+"correction": "សុភ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ឯកការ",
+"correction": "ឯកា",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អាធ្រាត្រ",
+"correction": "អធ្រាត្រ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "ស្គៀប",
+"correction": "ស្កៀប",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "និត",
+"correction": "នីតិ",
+"sessions": 6,
+"clients": 6
+},
+{
+"misspelling": "អន្តរាត",
+"correction": "អន្តរាយ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ហឬទ័យ",
+"correction": "ហឫទ័យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រំល",
+"correction": "រំឭក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កម្រឹត",
+"correction": "កម្រ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ក្លោង",
+"correction": "ខ្លោង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សំឡង",
+"correction": "សំឡេង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អតិភាព",
+"correction": "អាទិភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រតិប្ត",
+"correction": "ប្រតិបត្តិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រុះរាយ",
+"correction": "រួសរាយ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រសិទ្ភាព",
+"correction": "ប្រសិទ្ធភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ទំនេញ",
+"correction": "ទំនិញ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ផលវិបាក",
+"correction": "វិបាក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សោភណភាណ",
+"correction": "សោភណភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ភោគផល",
+"correction": "ភោគ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សុបន",
+"correction": "សុបិន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ស្នឹត",
+"correction": "ស្និត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ភិមាន",
+"correction": "វិមាន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កំន",
+"correction": "កំណើន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វឌ្ឌ",
+"correction": "វឌ្ឍន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឧណ្ណ",
+"correction": "ឧណ្ហ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប៊ិច",
+"correction": "ប៉ិច",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ជោកជ័យ",
+"correction": "ជោគជ័យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ទីវង្គត",
+"correction": "ទិវង្គត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សក្តិស",
+"correction": "ស័ក្ដិសម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឧត្តមានុវត្តន",
+"correction": "ឧត្តមានុវត្ត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "និរន្តរភាប",
+"correction": "និរន្តរភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បច្ចុបន្ន",
+"correction": "បច្ចុប្បន្ន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "លក្ខណ៖",
+"correction": "លក្ខណ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សណ្តែកក",
+"correction": "សណ្ដែក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ជំហ៊រ",
+"correction": "ជំហរ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រុងប",
+"correction": "ប្រុង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ផាសុខភាព",
+"correction": "សុខភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ក្រិត្យ",
+"correction": "ក្រឹត្យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ទុខ",
+"correction": "ទុក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ក្តរ",
+"correction": "ក្ដ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ហឹល",
+"correction": "ហិល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គោបារ",
+"correction": "គោបា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ចីរភាព។",
+"correction": "ចីរភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ម្រិច",
+"correction": "ម្រេច",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អព្យាក្រឹត្យ",
+"correction": "អព្យាក្រឹត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឈូរ",
+"correction": "ឈូឆរ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សឡេង",
+"correction": "សំឡេង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សមតិភាព",
+"correction": "សមត្ថភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បុញ្ញវន្ត",
+"correction": "បញ្ញវន្ត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឋាន៖",
+"correction": "ឋានៈ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឯឧត្តម",
+"correction": "ឯកឧត្តម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ផ្គូរផ្គ",
+"correction": "ផ្គូផ្គង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ភតិបត",
+"correction": "ភតិកៈ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិស្ស័យ",
+"correction": "វិស័យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បច្ចុុប្បន្ន",
+"correction": "បច្ចុប្បន្ន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កញ្ច",
+"correction": "កញ្ជះ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មង្ក",
+"correction": "មង្គល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សោផ",
+"correction": "សោភា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អនិវត្ត",
+"correction": "អនុវត្ត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ចរីភាព",
+"correction": "ចីរភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ផាសុកភ",
+"correction": "ផាសុក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិវាត",
+"correction": "វិវាទ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ក្លាច",
+"correction": "ក្លា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កម្មង",
+"correction": "កម្ម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សម្យ",
+"correction": "សមរម្យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មោឃ៖",
+"correction": "មោឃ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ទ្រុត",
+"correction": "ទ្រុឌ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កាំបិទ",
+"correction": "កាំបិត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អតិថជន",
+"correction": "អតិថិជន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អភិឌ្ឍ",
+"correction": "អភិវឌ្ឍ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គូម",
+"correction": "គោម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សុចរិតភ",
+"correction": "សុចរិត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ព័ត៏មាន",
+"correction": "ព័ត៌មាន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រមាធ",
+"correction": "ប្រមាថ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សំបូរ",
+"correction": "សំបួរ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រឡ",
+"correction": "ប្រលង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មនុសស",
+"correction": "មនុស្ស",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សឹង្ហ",
+"correction": "សិង្ហ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អនាក",
+"correction": "អនាគត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ម្កុដ",
+"correction": "មកុដ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អាគ",
+"correction": "អគារ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រមាត",
+"correction": "ប្រមាថ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រារព្ថ",
+"correction": "ប្រារព្ធ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អានាគត",
+"correction": "អនាគត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កម្រោល",
+"correction": "កំរោល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "និមួយៗ",
+"correction": "នីមួយៗ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បញ្ខ",
+"correction": "បញ្ច",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ដំឡង",
+"correction": "ដំឡើង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ហឹម",
+"correction": "ហ៊ឹម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សោទ",
+"correction": "សោត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អេស",
+"correction": "អេះ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ស្នារ",
+"correction": "ស្នា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សមិទ្ធផល",
+"correction": "សមិទ្ធ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សម្បុុក",
+"correction": "សម្បុក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សវនការ",
+"correction": "សវនាការ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "តួរលេខ",
+"correction": "តួលេខ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិស្ស",
+"correction": "វិស័យ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ស្រារ",
+"correction": "ស្រា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សំលៀក",
+"correction": "សម្លៀក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ភ្លៀវ",
+"correction": "ភ្លាវ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បង្គ",
+"correction": "បង្ក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ខ្សែករ",
+"correction": "ខ្សែក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិញ្ញាណក",
+"correction": "វិញ្ញាណ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បុគ្ក",
+"correction": "បុគ្គល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឥស្សរជន",
+"correction": "ឥស្សរ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រូបិយបណ្ណ",
+"correction": "រូបិយប័ណ្ណ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ធ្លោរ",
+"correction": "ធ្លោ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សមាសភាព",
+"correction": "សមាសភាគ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឧបករន",
+"correction": "ឧបករណ៍",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រាន",
+"correction": "ប្រាណ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ជំនឿរ",
+"correction": "ជំនឿ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សប្បរ",
+"correction": "សប្បុរស",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ចំណួន",
+"correction": "ចំនួន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មេកានិច",
+"correction": "មេកានិក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សវកម្ម",
+"correction": "សវនកម្ម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សិលធម",
+"correction": "សីលធម៌",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គន្លាត",
+"correction": "គម្លាត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ក្លើរ",
+"correction": "ក្លើ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បរិមាន",
+"correction": "បរិមាណ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឆ្ន",
+"correction": "ច្នៃ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អំរែក",
+"correction": "អម្រែក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "តំរៀប",
+"correction": "តម្រៀប",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អ៊ែម",
+"correction": "អែម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សាកស",
+"correction": "សាក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សិទ្ឌ",
+"correction": "សិទ្ធិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អ៊ួត",
+"correction": "អួត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិវឌ្ឍ",
+"correction": "វិវត្ត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "លក្ខខណ្ត",
+"correction": "លក្ខខណ្ឌ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សង្ក",
+"correction": "សង្គម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វ៉ាលីស",
+"correction": "វ៉ាលិស",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សោភណ្ឌភាព",
+"correction": "សោភណភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រចនាបង",
+"correction": "រចនាបថ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សើប",
+"correction": "ស៊ើប",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រន្ទារ",
+"correction": "រន្ទា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អាណាត្ត",
+"correction": "អាណត្តិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អត្ភាព",
+"correction": "អត្ថិភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កុម្ភ៖",
+"correction": "កុម្ភៈ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ពតមាន",
+"correction": "ព័ត៌មាន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រុសរាយ",
+"correction": "រួសរាយ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អាវុទ្ធ",
+"correction": "អាវុធ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឫទ្ធិពល",
+"correction": "ឥទ្ធិពល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រសិទ្ធិពរ",
+"correction": "ប្រសិទ្ធិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឧបត្ថមភ",
+"correction": "ឧបត្ថម្ភ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សម្ថតភាព",
+"correction": "សមត្ថភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សម្ភាព",
+"correction": "សមត្ថភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ងៀក",
+"correction": "ងាក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ជៀសវ",
+"correction": "ជៀស",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សមិទ្ធិផល",
+"correction": "សមិទ្ធិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ម៉ូឌែល",
+"correction": "ម៉ូដែល",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ម្លេស",
+"correction": "ម្ល៉េះ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រដ្ឃ",
+"correction": "រដ្ឋ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ទុរ៉េន",
+"correction": "ទុរេន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ធានាគារ",
+"correction": "ធនាគារ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អម្បែង",
+"correction": "អំបែង",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សន្ធិត",
+"correction": "សណ្ឋិត",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គុនាម",
+"correction": "គុណនាម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "បដិសេធន",
+"correction": "បដិសេធ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គុប",
+"correction": "គប់",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "គៀន",
+"correction": "កៀន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វិបិត្ត",
+"correction": "វិបត្តិ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វឌ្ឍនៈភាព",
+"correction": "វឌ្ឍនភាព",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ស្គេន",
+"correction": "ស្គែន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ប្រគុល",
+"correction": "ប្រគល់",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ជ្រេរ",
+"correction": "ជ្រេ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រាបរយ",
+"correction": "រៀបរយ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "អប្សុក",
+"correction": "អផ្សុក",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ភព្វ",
+"correction": "ភ័ព្វ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មេត្រ",
+"correction": "មេត្តា",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ពន្លឺន",
+"correction": "ពន្លឿន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សន្និសិទ",
+"correction": "សន្និសីទ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ឧណ្ឌ",
+"correction": "ឧណ្ហ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "រវៀម",
+"correction": "រវាម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ចង្គ្រាន",
+"correction": "ចង្ក្រាន",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សក្ស",
+"correction": "សាក្សី",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "មេខ",
+"correction": "មេឃ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "វីរក",
+"correction": "វីរ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ខណ្ធ",
+"correction": "ខណ្ឌ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សង្វែក",
+"correction": "សង្វេគ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កតញញ",
+"correction": "កតញ្ញូ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "ម៉ិច",
+"correction": "មិច",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "លម្ធ",
+"correction": "លម្អ",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "កម្មម",
+"correction": "កម្ម",
+"sessions": 5,
+"clients": 5
+},
+{
+"misspelling": "សណ្តោស",
+"correction": "សន្តោស",
+"sessions": 5,
+"clients": 5
+}
+]

@@ -70,7 +70,9 @@ The song list is private and not in this repository; run it on your own with `sc
 #### Finding short searches with a typo
 
 One typo in a short search can break all of its pairs. A second field with single clusters only (`outputBigrams=false`),
-searched together with the pairs at equal weight, recovers most of them. Two random runs on the songs, and the Wikipedia
+searched together with the pairs at equal weight, recovers most of them. **Do not use it like that in an app:** it finds the
+right song, but this table did not count unrelated results, and a short search such as លុយ also returned every song with a
+យ in it. See "Real typos and partial words" for a version that avoids this. Two random runs on the songs, and the Wikipedia
 sets (`BoostBench`), right answer in the top 10:
 
 | Search | pairs | pairs + singles field |
@@ -87,13 +89,56 @@ A random sample of 14 of these searches (without typos) on Spotify, Songs tab, 2
 Spotify searches a far larger catalogue, so this is not a like-for-like comparison. It did find some titles from a middle
 piece, so it does more than match whole titles.
 
+### Real typos and partial words
+
+[khmer-spelling-corrections](https://huggingface.co/datasets/seanghay/khmer-spelling-corrections) has 917 misspellings from
+real Khmer search sessions, each made by at least 5 people. They are split in half by word. The rules were written while
+looking at one half (470); these are the results on the other half (447), searched among 14,557 Wikipedia titles plus every
+correct word. A result is unrelated if it contains neither the typed text nor the correct word.
+
+| System | typo finds the word (top 10) | at #1 | unrelated results per search |
+|---|---|---|---|
+| ICUTokenizer | 11.0% | 8.7% | 5.1 |
+| KhmerBigramFilter, plain query | 50.6% | 34.2% | 3.4 |
+| **KhmerBigramFilter + KhmerQuery** | **65.8%** | **39.1%** | **2.3** |
+
+`KhmerQuery` is an example of how an app can search on top of the filter. It is not part of the Lucene filter. What it accounts for:
+
+- Letters of the two consonant series that sound alike, also as subscripts: ក/គ, ខ/ឃ, ច/ជ, ឆ/ឈ, ដ/ឌ/ត/ទ, ថ/ឋ/ឍ/ធ, ណ/ន, ប/ព, ផ/ភ, ល/ឡ (ចំនេញ for ចំណេញ)
+- The subscripts ង and ញ (ខ្ងុំ for ខ្ញុំ)
+- ំ for ម with a subscript (សំរាក for សម្រាក)
+- An extra silent រ at the end (ផ្ញើរ for ផ្ញើ)
+- Missing signs such as ់ ័ ៉ ៊, short and long vowels (ិ/ី/ឹ/ឺ, ុ/ូ), and in longer searches any wrong vowel (លអង for លំអង)
+- A last word that is not finished
+
+Exact spelling ranks first. A completely different cluster is only allowed if nothing else is found.
+
+Searches made from Wikipedia titles, 400 of each kind. Right title in the top 10, and unrelated results per search:
+
+| Search | ICUTokenizer | KhmerBigramFilter | + KhmerQuery |
+|---|---|---|---|
+| random piece of 2-3 clusters | 36.0%, 6.3 | 97.8%, 3.4 | **99.5%, 2.2** |
+| part of a sentence | 60.3%, 7.9 | 99.3%, 7.0 | **100%, 0.9** |
+| unfinished word | 26.3%, 7.5 | 70.3%, 6.1 | **99.0%, 1.6** |
+| one generated typo | 26.0%, 8.0 | 73.8%, 6.6 | **84.8%, 3.5** |
+
+One limit of the filter: a word of one cluster, such as ផ្កា, has no pair. With the default settings only 7-8% of such words
+are found, with `outputUnigrams=true` in the index analyzer 95-96%, and with ICUTokenizer 100%. (The words were chosen with
+ICU's dictionary, which favours ICU.)
+
+Reproduce the first table with `python3 scripts/typos.py`, `mvn -q compile dependency:build-classpath -Dmdep.outputFile=target/cp.txt`
+and `java -cp "target/classes:$(cat target/cp.txt)" khmersearch.PartialBench data/typos/test`. `Demo` is a local search page for your
+own list of songs (title, artist, album, separated by tabs).
+
 ### Read the numbers with care
+
+- Some pairs in the typo set are a different word rather than a typo (ភោគផល and ភោគ), so 100% is not possible.
 
 - `alias` is the fairest set: redirects written by Wikipedia editors. Some cannot be solved from text alone.
 - The look-alike spelling rules were chosen by a native speaker after looking at patterns in the `alias` set, so the
   gain from those rules (about 0.003) is not measured on unseen data.
 - `partial` defines relevance as "title contains the query", which favours n-gram methods.
-- `typo` and `encoding` errors are generated, not collected from real users.
+- In the first table, `typo` and `encoding` errors are generated, not collected from real users.
 - Titles are short, like song titles. Results for long documents may differ.
 
 ## Prior art
@@ -109,6 +154,6 @@ piece, so it does more than match whole titles.
 
 ## Data and licences
 
-Titles in `data/` come from Khmer Wikipedia dumps, CC BY-SA 4.0. The reordering is ported from MIT code, (c) 2021 Trey Jones.
+Titles in `data/` come from Khmer Wikipedia dumps, CC BY-SA 4.0. `data/typos/pairs.json` is a copy of seanghay/khmer-spelling-corrections, CC BY-SA 4.0. The reordering is ported from MIT code, (c) 2021 Trey Jones.
 
 Code, tests and benchmark were written with Claude Code. The spelling rules were decided by a native Khmer speaker.
