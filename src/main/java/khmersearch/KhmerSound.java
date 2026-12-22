@@ -28,6 +28,7 @@ final class KhmerSound extends Analyzer {
     b.add("\u17D2\u1784", "\u17D2\u1789"); // subscript ngo and nyo
     b.add("\u17C6", "\u1798"); b.add("\u1798\u17D2", "\u1798"); // the sign for m, and m with a subscript
     for (char c = '\u17C8'; c <= '\u17D1'; c++) b.add(String.valueOf(c), ""); // signs that are often left out
+    b.add("\u17C7", "\u179F"); // both are an h sound at the end
     MAP = b.build();
   }
 

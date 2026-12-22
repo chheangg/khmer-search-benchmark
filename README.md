@@ -107,11 +107,33 @@ correct word. A result is unrelated if it contains neither the typed text nor th
 - Letters of the two consonant series that sound alike, also as subscripts: ក/គ, ខ/ឃ, ច/ជ, ឆ/ឈ, ដ/ឌ/ត/ទ, ថ/ឋ/ឍ/ធ, ណ/ន, ប/ព, ផ/ភ, ល/ឡ (ចំនេញ for ចំណេញ)
 - The subscripts ង and ញ (ខ្ងុំ for ខ្ញុំ)
 - ំ for ម with a subscript (សំរាក for សម្រាក)
+- ស and ះ at the end (រទេស for រទេះ)
 - An extra silent រ at the end (ផ្ញើរ for ផ្ញើ)
 - Missing signs such as ់ ័ ៉ ៊, short and long vowels (ិ/ី/ឹ/ឺ, ុ/ូ), and in longer searches any wrong vowel (លអង for លំអង)
 - A last word that is not finished
 
 Exact spelling ranks first. A completely different cluster is only allowed if nothing else is found.
+
+The same held-out typos on 1,848 [songs from before 1975](https://huggingface.co/datasets/navinnseab/khmer-song-before-1975),
+for the 81 typos whose correct word is in 1 to 10 titles (`scripts/old_songs.py`):
+
+| System | typo finds the song (top 10) | correct spelling finds the song | unrelated results per typo search |
+|---|---|---|---|
+| ICUTokenizer | 8.6% | 59.5% | 1.5 |
+| KhmerBigramFilter, plain query | 32.1% | 83.8% | 0.7 |
+| **KhmerBigramFilter + KhmerQuery** | **71.6%** | **95.9%** | 1.5 |
+
+Whole web pages instead of titles: [KSE-Web3K](https://huggingface.co/datasets/Backkh/KSE-Web3K), 3,000 pages and the 293 searches
+with a relevant page (`scripts/kse.py`, `KseBench`). Its judgments are "silver", only partly checked by people:
+
+| System | nDCG@10 | recall@10 |
+|---|---|---|
+| StandardAnalyzer | 0.850 | 77.7% |
+| ICUTokenizer | 0.903 | 90.8% |
+| **KhmerBigramFilter, plain query** | **0.917** | **94.0%** |
+| KhmerBigramFilter + KhmerQuery | 0.849 | 85.3% |
+
+So `KhmerQuery` is for titles and names. For long texts, use the filter with a plain query.
 
 Searches made from Wikipedia titles, 400 of each kind. Right title in the top 10, and unrelated results per search:
 
@@ -139,7 +161,7 @@ own list of songs (title, artist, album, separated by tabs).
   gain from those rules (about 0.003) is not measured on unseen data.
 - `partial` defines relevance as "title contains the query", which favours n-gram methods.
 - In the first table, `typo` and `encoding` errors are generated, not collected from real users.
-- Titles are short, like song titles. Results for long documents may differ.
+- Except for KSE-Web3K, the texts are short titles.
 
 ## Prior art
 
@@ -154,6 +176,6 @@ own list of songs (title, artist, album, separated by tabs).
 
 ## Data and licences
 
-Titles in `data/` come from Khmer Wikipedia dumps, CC BY-SA 4.0. `data/typos/pairs.json` is a copy of seanghay/khmer-spelling-corrections, CC BY-SA 4.0. The reordering is ported from MIT code, (c) 2021 Trey Jones.
+Titles in `data/` come from Khmer Wikipedia dumps, CC BY-SA 4.0. `data/typos/pairs.json` is a copy of seanghay/khmer-spelling-corrections, CC BY-SA 4.0. `data/songs/songs.json` has the titles and singers of navinnseab/khmer-song-before-1975, MIT. The reordering is ported from MIT code, (c) 2021 Trey Jones.
 
 Code, tests and benchmark were written with Claude Code. The spelling rules were decided by a native Khmer speaker.

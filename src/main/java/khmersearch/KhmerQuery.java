@@ -16,7 +16,7 @@ import org.apache.lucene.search.*;
 import org.apache.lucene.util.BytesRef;
 
 /**
- * One rule set for whole words, parts of a sentence and unfinished words. Each field is indexed four times: cluster pairs (name),
+ * For titles and names, not for long texts. One rule set for whole words, parts of a sentence and unfinished words. Each field is indexed four times: cluster pairs (name),
  * single clusters without marks (name + "1"), only the letters of each cluster, without vowels and signs (name + "0"), and
  * clusters as they sound (name + "s", see {@link KhmerSound}).
  *
@@ -40,6 +40,8 @@ public final class KhmerQuery {
   static final Pattern FINISHED = Pattern.compile("[\\s\u200b\u17C6-\u17C8\u17CB-\u17D1]$");
   /** The subscripts of nyo and ngo are often mixed up, as in U+1781 U+17D2 U+1784. They also make different words, so the exact one ranks first. */
   static final Pattern NYO = Pattern.compile("\u17D2\u1784");
+  /** From this many clusters on, a search may be a sentence, whose words can be anywhere in a text. */
+  static final int LONG = 6;
   static final int EXPANSIONS = 1024;
 
   /** For searching. */
@@ -87,7 +89,11 @@ public final class KhmerQuery {
   /** Strict rules first. Only if they find nothing, a cluster may be a different one. */
   static TopDocs search(IndexSearcher s, String text, int n, String... fields) throws IOException {
     var hits = s.search(build(text, false, fields), n);
-    return hits.scoreDocs.length > 0 ? hits : s.search(build(text, true, fields), n);
+    if (hits.scoreDocs.length == 0) hits = s.search(build(text, true, fields), n);
+    if (hits.scoreDocs.length > 0) return hits;
+    try (var pairs = pairs(); var singles = singles()) { // a question, for example: its words are not next to each other in the answer
+      return terms(singles, text).size() < LONG ? hits : s.search(PartialBench.terms(pairs, text, fields, false), n);
+    }
   }
 
   static Query build(String text, boolean loose, String... fields) throws IOException {

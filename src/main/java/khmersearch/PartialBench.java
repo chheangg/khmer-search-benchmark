@@ -14,7 +14,7 @@ import org.apache.lucene.util.QueryBuilder;
 public final class PartialBench {
   interface Build { Query of(String text, String[] fields) throws Exception; }
 
-  static Query terms(Analyzer a, String text, String[] fields, boolean prefix) throws Exception {
+  static Query terms(Analyzer a, String text, String[] fields, boolean prefix) throws java.io.IOException {
     var b = new BooleanQuery.Builder(); var t = KhmerQuery.terms(a, text);
     for (String f : fields) for (int i = 0; i < t.size(); i++) b.add(prefix && i == t.size() - 1
         ? new PrefixQuery(new Term(f, t.get(i)), new MultiTermQuery.TopTermsBlendedFreqScoringRewrite(50)) : new TermQuery(new Term(f, t.get(i))), BooleanClause.Occur.SHOULD);
