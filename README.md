@@ -20,25 +20,44 @@ Every title is stored in two ways, and a search is cut the same way. For ត្�
 A misspelled word still shares most of its pieces with the right one. Both parts are scored with BM25, the standard search formula, and added.
 There is no dictionary and no trained model.
 
+**Long text** is also cut into windows of 32 letters that overlap by half. A text counts as much as its best window, compared with the search letter by letter.
+This is used for searches of up to 16 letters. Longer searches use the whole text.
+
 ## Results
 
 "Found" means the right answer is in the first 10 results. The second number is how often it is first.
 
-| Found / first, out of 100 | Real misspellings (447) | Typos fixed on Wikipedia (945) | The same Wikipedia typos, inside long text (582) |
+| Found / first, out of 100 | Real misspellings (447) | Typos fixed on Wikipedia (945) | Wikipedia typos inside long text (582), with windows |
 |---|---|---|---|
-| Lucene default | 0 / 0 | 0 / 0 | 0 / 0 |
-| ICU word splitter | 11 / 9 | 68 / 48 | 30 / 23 |
-| ICU + fuzzy search (the usual typo setting) | 47 / 31 | 72 / 56 | 30 / 22 |
-| 2-letter pieces | 81 / 48 | 99 / 93 | 50 / 44 |
-| 3-letter pieces | 71 / 42 | 98 / 89 | 68 / 59 |
+| Lucene default\* | 0 / 0 | 0 / 0 | 0 / 0 |
+| ICU word splitter\* | 11 / 9 | 68 / 48 | 30 / 23 |
+| ICU + fuzzy search\* (the usual typo setting) | 47 / 31 | 72 / 56 | 30 / 22 |
+| 2-letter pieces | 81 / 48 | 99 / 93 | 84 / 72 |
+| 3-letter pieces | 71 / 42 | 98 / 89 | 86 / 74 |
 | Simple spell check | 94 / 64 | 100 / 95 | not possible |
-| **This method** | **92 / 58** | **99 / 94** | **68 / 59** |
+| **This method** | **92 / 58** | **99 / 94** | **87 / 75** |
+
+\*Searched the usual way, in whole texts without windows.
 
 - **Compared with word splitting, the gap is large everywhere.** Fuzzy search doesn't close it, because a typo also changes where the words are cut.
 - **A simple spell check is just as good on single words.** It compares the search with every title, so it can't search inside a text.
-- **In long text, plain 3-letter pieces do as well as this method.** On the 447 misspellings they find much less (71 against 92).
 - **What each part adds** on the 447 misspellings: the first and last letter do most of the work (81 to 91 found). The sound rules add about 4 more.
   Syllable pairs don't help with typos. They help when you type only part of a title, and in long text.
+
+### Long text
+
+The 582 Wikipedia typos again, searched in 60,000 paragraphs. The windows were set up on Thai and not changed for Khmer.
+
+| Found / first, out of 100 | Whole text | Best window |
+|---|---|---|
+| ICU + fuzzy search | 30 / 22 | not tested |
+| 2-letter pieces | 50 / 44 | 84 / 72 |
+| 3-letter pieces | 68 / 59 | 86 / 74 |
+| **This method** | 68 / 59 | **87 / 75** |
+
+- **The windows do most of the work here.** Any of the letter methods improves a lot with them.
+- With windows, this method is 3 points ahead of 2-letter pieces (95% interval 1 to 5). The 1 point over 3-letter pieces could be chance (-0.3 to 2.6).
+- The windows have to be indexed as texts of their own, so the index more than doubles.
 
 ## Read the numbers with care
 
