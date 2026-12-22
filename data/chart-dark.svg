@@ -1,64 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="482" viewBox="0 0 920 482" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>Real Khmer typos: how often each method finds the right word, and how many unrelated results it shows</title><rect width="920" height="482" fill="#191919"/>
-<text x="24" y="34" fill="#efefef" font-size="18" font-weight="600" text-anchor="start">Searching with a real Khmer typo</text>
-<text x="24" y="56" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">447 misspellings people made. Blue: this project.</text>
-<text x="260" y="92" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">Right word in the top 10 (more is better)</text>
-<text x="620" y="92" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">Unrelated results per search (less is better)</text>
-<text x="248" y="125" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">NGramTokenizer, 2 letters</text>
-<path d="M260 112h216.6q4 0 4 4v8q0 4 -4 4h-216.6z" fill="#5c5c5c"/>
-<text x="486.59000000000003" y="125" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">81.7%</text>
-<path d="M620 112h161.6q4 0 4 4v8q0 4 -4 4h-161.6z" fill="#5c5c5c"/>
-<text x="791.6" y="125" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">6.9</text>
-<text x="248" y="155" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">NGramTokenizer, 3 letters</text>
-<path d="M260 142h186.9q4 0 4 4v8q0 4 -4 4h-186.9z" fill="#5c5c5c"/>
-<text x="456.89" y="155" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">70.7%</text>
-<path d="M620 142h144.8q4 0 4 4v8q0 4 -4 4h-144.8z" fill="#5c5c5c"/>
-<text x="774.8" y="155" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">6.2</text>
-<text x="248" y="185" fill="#efefef" font-size="13" font-weight="600" text-anchor="end">KhmerBigramFilter + KhmerQuery</text>
-<path d="M260 172h166.9q4 0 4 4v8q0 4 -4 4h-166.9z" fill="#338ced"/>
-<text x="436.90999999999997" y="185" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">63.3%</text>
-<path d="M620 172h24.8q4 0 4 4v8q0 4 -4 4h-24.8z" fill="#338ced"/>
-<text x="654.8" y="185" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">1.2</text>
-<text x="248" y="215" fill="#efefef" font-size="13" font-weight="600" text-anchor="end">KhmerBigramFilter</text>
-<path d="M260 202h132.6q4 0 4 4v8q0 4 -4 4h-132.6z" fill="#338ced"/>
-<text x="402.62" y="215" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">50.6%</text>
-<path d="M620 202h77.6q4 0 4 4v8q0 4 -4 4h-77.6z" fill="#338ced"/>
-<text x="707.6" y="215" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">3.4</text>
-<text x="248" y="245" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">Meilisearch splitter (charabia)</text>
-<path d="M260 232h46.2q4 0 4 4v8q0 4 -4 4h-46.2z" fill="#5c5c5c"/>
-<text x="316.22" y="245" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">18.6%</text>
-<path d="M620 232h156.8q4 0 4 4v8q0 4 -4 4h-156.8z" fill="#5c5c5c"/>
-<text x="786.8" y="245" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">6.7</text>
-<text x="248" y="275" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">khmer-tokenizer-core</text>
-<path d="M260 262h39.5q4 0 4 4v8q0 4 -4 4h-39.5z" fill="#5c5c5c"/>
-<text x="309.47" y="275" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">16.1%</text>
-<path d="M620 262h161.6q4 0 4 4v8q0 4 -4 4h-161.6z" fill="#5c5c5c"/>
-<text x="791.6" y="275" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">6.9</text>
-<text x="248" y="305" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">ICU + Wikimedia reordering</text>
-<path d="M260 292h26.8q4 0 4 4v8q0 4 -4 4h-26.8z" fill="#5c5c5c"/>
-<text x="296.78" y="305" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">11.4%</text>
-<path d="M620 292h116.0q4 0 4 4v8q0 4 -4 4h-116.0z" fill="#5c5c5c"/>
-<text x="746.0" y="305" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">5.0</text>
-<text x="248" y="335" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">ICU</text>
-<path d="M260 322h25.7q4 0 4 4v8q0 4 -4 4h-25.7z" fill="#5c5c5c"/>
-<text x="295.7" y="335" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">11.0%</text>
-<path d="M620 322h118.4q4 0 4 4v8q0 4 -4 4h-118.4z" fill="#5c5c5c"/>
-<text x="748.4" y="335" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">5.1</text>
-<text x="248" y="365" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">khmer-nltk</text>
-<path d="M260 352h19.0q4 0 4 4v8q0 4 -4 4h-19.0z" fill="#5c5c5c"/>
-<text x="288.95" y="365" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">8.5%</text>
-<path d="M620 352h24.8q4 0 4 4v8q0 4 -4 4h-24.8z" fill="#5c5c5c"/>
-<text x="654.8" y="365" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">1.2</text>
-<text x="248" y="395" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">khmercut</text>
-<path d="M260 382h19.0q4 0 4 4v8q0 4 -4 4h-19.0z" fill="#5c5c5c"/>
-<text x="288.95" y="395" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">8.5%</text>
-<path d="M620 382h24.8q4 0 4 4v8q0 4 -4 4h-24.8z" fill="#5c5c5c"/>
-<text x="654.8" y="395" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">1.2</text>
-<text x="248" y="425" fill="#efefef" font-size="13" font-weight="400" text-anchor="end">Lucene default</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="564" viewBox="0 0 880 564" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>If you misspell a Khmer word, can search still find it?</title><rect width="880" height="564" rx="12" fill="#191919"/>
+<text x="28" y="44" fill="#efefef" font-size="22" font-weight="600">If you misspell a Khmer word, can search still find it?</text>
+<text x="28" y="72" fill="#9c9c9c" font-size="14" font-weight="400">At least 75 people typed សំលេង when they wanted សំឡេង (voice). We searched 447 real misspellings like that.</text>
+<text x="262" y="124" fill="#efefef" font-size="15" font-weight="600">Finds the right word</text>
+<text x="262" y="144" fill="#9c9c9c" font-size="13" font-weight="400">times out of 100 (more is better)</text>
+<text x="598" y="124" fill="#efefef" font-size="15" font-weight="600">Shows unrelated results</text>
+<text x="598" y="144" fill="#9c9c9c" font-size="13" font-weight="400">out of the 10 results (fewer is better)</text>
+<text x="28" y="188" fill="#efefef" font-size="14" font-weight="400">2-letter pieces</text>
+<path d="M262 176h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 176h159.4q4 0 4 4v6q0 4 -4 4h-159.4z" fill="#6e6e6e"/>
+<text x="474" y="188" fill="#efefef" font-size="14" font-weight="400">82</text>
+<path d="M598 176h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 176h134.0q4 0 4 4v6q0 4 -4 4h-134.0z" fill="#6e6e6e"/>
+<text x="810" y="188" fill="#efefef" font-size="14" font-weight="400">7</text>
+<text x="28" y="222" fill="#efefef" font-size="14" font-weight="400">3-letter pieces</text>
+<path d="M262 210h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 210h137.4q4 0 4 4v6q0 4 -4 4h-137.4z" fill="#6e6e6e"/>
+<text x="474" y="222" fill="#efefef" font-size="14" font-weight="400">71</text>
+<path d="M598 210h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 210h120.0q4 0 4 4v6q0 4 -4 4h-120.0z" fill="#6e6e6e"/>
+<text x="810" y="222" fill="#efefef" font-size="14" font-weight="400">6</text>
+<text x="28" y="256" fill="#efefef" font-size="14" font-weight="600">This project + typo rules</text>
+<path d="M262 244h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 244h122.6q4 0 4 4v6q0 4 -4 4h-122.6z" fill="#338ced"/>
+<text x="474" y="256" fill="#efefef" font-size="14" font-weight="600">63</text>
+<path d="M598 244h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 244h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#338ced"/>
+<text x="810" y="256" fill="#efefef" font-size="14" font-weight="600">1</text>
+<text x="28" y="290" fill="#efefef" font-size="14" font-weight="600">This project</text>
+<path d="M262 278h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 278h97.2q4 0 4 4v6q0 4 -4 4h-97.2z" fill="#338ced"/>
+<text x="474" y="290" fill="#efefef" font-size="14" font-weight="600">51</text>
+<path d="M598 278h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 278h64.0q4 0 4 4v6q0 4 -4 4h-64.0z" fill="#338ced"/>
+<text x="810" y="290" fill="#efefef" font-size="14" font-weight="600">3</text>
+<text x="28" y="324" fill="#efefef" font-size="14" font-weight="400">Meilisearch's word splitter</text>
+<path d="M262 312h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 312h33.2q4 0 4 4v6q0 4 -4 4h-33.2z" fill="#6e6e6e"/>
+<text x="474" y="324" fill="#efefef" font-size="14" font-weight="400">19</text>
+<path d="M598 312h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 312h130.0q4 0 4 4v6q0 4 -4 4h-130.0z" fill="#6e6e6e"/>
+<text x="810" y="324" fill="#efefef" font-size="14" font-weight="400">7</text>
+<text x="28" y="358" fill="#efefef" font-size="14" font-weight="400">khmer-tokenizer-core</text>
+<path d="M262 346h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 346h28.2q4 0 4 4v6q0 4 -4 4h-28.2z" fill="#6e6e6e"/>
+<text x="474" y="358" fill="#efefef" font-size="14" font-weight="400">16</text>
+<path d="M598 346h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 346h134.0q4 0 4 4v6q0 4 -4 4h-134.0z" fill="#6e6e6e"/>
+<text x="810" y="358" fill="#efefef" font-size="14" font-weight="400">7</text>
+<text x="28" y="392" fill="#efefef" font-size="14" font-weight="400">ICU + Wikimedia's reordering</text>
+<path d="M262 380h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 380h18.8q4 0 4 4v6q0 4 -4 4h-18.8z" fill="#6e6e6e"/>
+<text x="474" y="392" fill="#efefef" font-size="14" font-weight="400">11</text>
+<path d="M598 380h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 380h96.0q4 0 4 4v6q0 4 -4 4h-96.0z" fill="#6e6e6e"/>
+<text x="810" y="392" fill="#efefef" font-size="14" font-weight="400">5</text>
+<text x="28" y="426" fill="#efefef" font-size="14" font-weight="400">ICU, Lucene's Khmer option</text>
+<path d="M262 414h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 414h18.0q4 0 4 4v6q0 4 -4 4h-18.0z" fill="#6e6e6e"/>
+<text x="474" y="426" fill="#efefef" font-size="14" font-weight="400">11</text>
+<path d="M598 414h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 414h98.0q4 0 4 4v6q0 4 -4 4h-98.0z" fill="#6e6e6e"/>
+<text x="810" y="426" fill="#efefef" font-size="14" font-weight="400">5</text>
+<text x="28" y="460" fill="#efefef" font-size="14" font-weight="400">khmer-nltk</text>
+<path d="M262 448h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 448h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
+<text x="474" y="460" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M598 448h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 448h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
+<text x="810" y="460" fill="#efefef" font-size="14" font-weight="400">1</text>
+<text x="28" y="494" fill="#efefef" font-size="14" font-weight="400">khmercut</text>
+<path d="M262 482h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 482h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
+<text x="474" y="494" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M598 482h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 482h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
+<text x="810" y="494" fill="#efefef" font-size="14" font-weight="400">1</text>
+<text x="28" y="528" fill="#efefef" font-size="14" font-weight="400">Lucene default</text>
+<path d="M262 516h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
 
-<text x="266.0" y="425" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">0.0%</text>
+<text x="474" y="528" fill="#efefef" font-size="14" font-weight="400">0</text>
+<path d="M598 516h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
 
-<text x="626.0" y="425" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">0.0</text>
-<path d="M260 106V436" stroke="#474747"/>
-<path d="M620 106V436" stroke="#474747"/>
-<text x="24" y="468" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="start">A method that finds nothing also shows nothing unrelated, so read the two sides together.</text>
+<text x="810" y="528" fill="#efefef" font-size="14" font-weight="400">0*</text>
 </svg>

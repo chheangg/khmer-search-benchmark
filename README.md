@@ -1,15 +1,22 @@
 # Fixing Khmer search
 
-Khmer is written without spaces between words. Search engines that are not told how to handle this
-index a whole title as one token, so searching for a word inside the title finds nothing.
+Khmer has no spaces between words, and people often spell the same word in different ways. Most search is not built for either,
+so songs, names and pages are there but people can't find them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="data/chart-dark.svg">
-  <img src="data/chart-light.svg" alt="Real Khmer typos: how often each method finds the right word, and how many unrelated results it shows. The numbers are in the table under Other tools.">
+  <img src="data/chart-light.svg" alt="If you misspell a Khmer word, can search still find it? How often each method finds the right word, and how many unrelated results it shows. The numbers are in the table under Other tools.">
 </picture>
 
-Plain letter n-grams find the most typos but show many unrelated results. `KhmerBigramFilter` finds fewer and shows about half as
-many. `KhmerQuery` adds typo rules on the search side; it is example code, not part of Lucene. [All numbers](#other-tools).
+- **Most tools split Khmer into words first.** One wrong letter and they don't recognize the word, so they find it less than 20 times out of 100.
+- **Cutting text into 2 or 3 letters finds the most**, but more than half of what it shows is unrelated.
+- **This project is in between.** It pairs up neighbouring syllables instead of guessing words. With the typo rules it finds 63 out of 100
+  and shows about 1 unrelated result.
+
+\*Lucene's default shows nothing unrelated because it finds nothing.
+
+The filter is [proposed to Apache Lucene](https://github.com/apache/lucene/pull/17194). The typo rules (`KhmerQuery`) are example code in this repository,
+not part of that proposal. [All numbers and tool versions](#other-tools).
 
 ## What Spotify does (Songs tab, visible top 10, one account, 21 Dec 2026)
 
