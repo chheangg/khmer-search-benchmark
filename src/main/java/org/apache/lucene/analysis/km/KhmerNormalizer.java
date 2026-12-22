@@ -199,7 +199,7 @@ final class KhmerNormalizer {
           i++;
         }
       }
-      if (out > 1 && isVowelAbove(c) && s[out - 1] == c) {
+      if (out > 1 && s[out - 1] == c) {
         continue; // the same vowel was typed twice, once in halves
       }
       s[out++] = c;

@@ -47,6 +47,30 @@ dictionary. The source is in [src/main/java/org/apache/lucene/analysis/km](src/m
 0.75 to 0.77 on `alias`, but indexing and querying both single clusters and pairs makes Lucene's `QueryBuilder` fail with
 `TooManyClauses` on longer queries (seen from 18 characters with the existing `CJKBigramFilter`).
 
+### Random searches on real songs
+
+2,003 songs from two personal playlists (364 with Khmer titles), with title, artist and album as separate fields.
+Three random runs of 5,600 searches each. Share of searches with the right song in the top 10, range over the runs:
+
+| Search made from a title | StandardAnalyzer | ICUTokenizer | KhmerBigramFilter |
+|---|---|---|---|
+| random piece | 0% | 77-79% | **99.7-100%** |
+| end of the title | 0% | 83-85% | **100%** |
+| different typing order | 0% | 78-80% | **100%** |
+| mixed spelling | 0% | 84-88% | **100%** |
+| piece with an extra space | 0-0.1% | 58-61% | **98-99%** |
+| piece + artist name | 34-38% | 72-74% | **94%** |
+| piece with one typo | 0% | 45-46% | **81-82%** |
+| all of these at once | 0% | 33-35% | **72-74%** |
+
+StandardAnalyzer scores 0% because every search is a part or a variation of a title, never the exact title. The variations
+follow the same rules the filter normalizes, so 100% there shows that the rules work, not how often people type that way.
+The song list is private and not in this repository; run it on your own with `scripts/song_queries.py` and `SongBench`.
+
+A random sample of 14 of these searches (without typos) on Spotify, Songs tab, 21 Dec 2026: 5 found the song in the top 10.
+Spotify searches a far larger catalogue, so this is not a like-for-like comparison. It did find some titles from a middle
+piece, so it does more than match whole titles.
+
 ### Read the numbers with care
 
 - `alias` is the fairest set: redirects written by Wikipedia editors. Some cannot be solved from text alone.
