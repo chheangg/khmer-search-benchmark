@@ -50,6 +50,18 @@ public final class Analyzers {
     };
   }
 
+  /** Lucene's own NGramTokenizer: pieces of n characters, not across spaces. */
+  static Analyzer ngrams(int n) {
+    return new Analyzer() {
+      @Override protected TokenStreamComponents createComponents(String f) {
+        var t = new org.apache.lucene.analysis.ngram.NGramTokenizer(n, n) {
+          @Override protected boolean isTokenChar(int c) { return !Character.isWhitespace(c) && c != 0x200b; }
+        };
+        return new TokenStreamComponents(t, new LowerCaseFilter(t));
+      }
+    };
+  }
+
   /** Orthographic-cluster n-grams (n = 1..maxN) for Khmer runs, lower-cased words for the rest. */
   static Analyzer clusters(UnaryOperator<String> pre, int maxN) {
     return new Analyzer() {

@@ -8,3 +8,5 @@ private/
 data/typos/learn/
 data/typos/test/
 data/songs/*.tsv
+runs-other/
+scripts/other_tools/Cargo.lock

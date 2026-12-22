@@ -90,21 +90,31 @@ public final class KhmerQuery {
 
   /** Goes from strict to loose, and stops at the first step that finds something. So a guess is never mixed with better results. */
   static TopDocs search(IndexSearcher s, String text, int n, String... fields) throws IOException {
+    try {
+      return search(s, text, n, true, fields);
+    } catch (IllegalStateException e) { // too many clusters start with the last one, so take it as finished
+      return search(s, text, n, false, fields);
+    }
+  }
+
+  private static TopDocs search(IndexSearcher s, String text, int n, boolean typing, String... fields) throws IOException {
     TopDocs hits;
     for (int level = EXACT; level <= CLUSTER; level++) for (boolean split : new boolean[] {false, true}) {
       if (split && !text.strip().matches(".*\\s.*")) continue;
-      hits = s.search(build(text, level, split, BooleanClause.Occur.MUST, fields), level == CLUSTER ? Math.min(n, GUESSES) : n);
+      hits = s.search(build(text, level, split, typing, BooleanClause.Occur.MUST, fields), level == CLUSTER ? Math.min(n, GUESSES) : n);
       if (hits.scoreDocs.length > 0) return hits;
     }
     try (var pairs = pairs(); var singles = singles()) { // a question, for example: its words are not next to each other in the answer
       if (terms(singles, text).size() >= LONG) return s.search(PartialBench.terms(pairs, text, fields, false), n);
     }
-    return s.search(build(text, EXACT, true, BooleanClause.Occur.SHOULD, fields), n); // any part of the search
+    return s.search(build(text, EXACT, true, typing, BooleanClause.Occur.SHOULD, fields), n); // any part of the search
   }
 
-  /** @param split whether the parts between spaces may be in different places, such as a title and a singer */
-  static Query build(String text, int level, boolean split, BooleanClause.Occur occur, String... fields) throws IOException {
-    var all = new BooleanQuery.Builder(); var m = RUN.matcher(text); boolean unfinished = !FINISHED.matcher(text).find();
+  /** @param split whether the parts between spaces may be in different places, such as a title and a singer
+   * @param typing whether the last cluster may be unfinished
+   */
+  static Query build(String text, int level, boolean split, boolean typing, BooleanClause.Occur occur, String... fields) throws IOException {
+    var all = new BooleanQuery.Builder(); var m = RUN.matcher(text); boolean unfinished = typing && !FINISHED.matcher(text).find();
     try (var pairs = pairs(); var singles = singles(); var sound = new KhmerSound()) {
       while (m.find()) {
         boolean khmer = m.group().codePoints().anyMatch(c -> Character.UnicodeScript.of(c) == Character.UnicodeScript.KHMER);

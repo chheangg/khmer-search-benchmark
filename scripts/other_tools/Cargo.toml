@@ -1,0 +1,9 @@
+[package]
+name = "seg"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+charabia = { version = "=0.10.0", default-features = false, features = ["khmer"] }
+khmer-tokenizer-core = { git = "https://github.com/Alujack/khmer-tokenizer", rev = "f38eae5924d4e41a46fd2204cf6951cdb0dc8908" }

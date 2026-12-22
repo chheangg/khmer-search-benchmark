@@ -3,6 +3,14 @@
 Khmer is written without spaces between words. Search engines that are not told how to handle this
 index a whole title as one token, so searching for a word inside the title finds nothing.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="data/chart-dark.svg">
+  <img src="data/chart-light.svg" alt="Real Khmer typos: how often each method finds the right word, and how many unrelated results it shows. The numbers are in the table under Other tools.">
+</picture>
+
+Plain letter n-grams find the most typos but show many unrelated results. `KhmerBigramFilter` finds fewer and shows about half as
+many. `KhmerQuery` adds typo rules on the search side; it is example code, not part of Lucene. [All numbers](#other-tools).
+
 ## What Spotify does (Songs tab, visible top 10, one account, 21 Dec 2026)
 
 Target song: នឹកអូនជានិច្ច, Sinn Sisamouth.
@@ -152,6 +160,34 @@ ICU's dictionary, which favours ICU.)
 Reproduce the first table with `python3 scripts/typos.py`, `mvn -q compile dependency:build-classpath -Dmdep.outputFile=target/cp.txt`
 and `java -cp "target/classes:$(cat target/cp.txt)" khmersearch.PartialBench data/typos/test`. `Demo` is a local search page for your
 own list of songs (title, artist, album, separated by tabs).
+
+### Other tools
+
+The same searches with other ways to split Khmer. Each tool splits the titles and the searches, and the rest
+is the same: BM25, OR, top 10. Sorted by real typos found.
+
+| Tool | Wikipedia `alias` (3,843) | real typos (447) | typo, right at #1 | typo, unrelated per search |
+|---|---|---|---|---|
+| NGramTokenizer, 2 letters | 76.9% | 81.7% | 47.9% | 6.9 |
+| NGramTokenizer, 3 letters | 75.9% | 70.7% | 40.7% | 6.2 |
+| **KhmerBigramFilter + KhmerQuery** | 63.6% | 63.3% | 42.3% | 1.2 |
+| **KhmerBigramFilter** | 73.3% | 50.6% | 34.2% | 3.4 |
+| Meilisearch splitter (charabia) | 62.2% | 18.6% | 15.0% | 6.7 |
+| khmer-tokenizer-core | 67.6% | 16.1% | 13.2% | 6.9 |
+| ICU + Wikimedia reordering | 62.6% | 11.4% | 9.2% | 5.0 |
+| ICU | 61.3% | 11.0% | 8.7% | 5.1 |
+| khmer-nltk | 63.4% | 8.5% | 6.0% | 1.2 |
+| khmercut | 62.9% | 8.5% | 6.0% | 1.2 |
+| Lucene default | 17.7% | 0.0% | 0.0% | 0.0 |
+
+- Lucene's `NGramTokenizer` finds more than `KhmerBigramFilter` on both sets, and shows about twice as many unrelated results on typos.
+- `KhmerQuery` finds less than the plain filter on `alias`, because it stops at the closest matches.
+- The rules in `KhmerQuery` were written for Khmer typos. The other tools got no extra typo rules.
+- This compares how the tools split text, not whole search engines. Meilisearch has its own typo matching, which is not used here.
+- ICU + Wikimedia reordering is a rebuild of their method, not their plugin.
+
+Versions: charabia 0.10.0, khmer-nltk 1.6, khmercut 0.2.0, khmer-tokenizer-core at f38eae5. All sets: [data/results-other-tools.md](data/results-other-tools.md).
+Rerun with `scripts/other_tools/run.sh` (needs Rust), then `python3 scripts/chart.py`.
 
 ### Read the numbers with care
 
