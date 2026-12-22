@@ -45,6 +45,23 @@ This is used for searches of up to 16 letters. Longer searches use the whole tex
 - **What each part adds** on the 447 misspellings: the first and last letter do most of the work (81 to 91 found). The sound rules add about 4 more.
   Syllable pairs don't help with typos. They help when you type only part of a title, and in long text.
 
+### Against a real Khmer spellchecker
+
+[AKARA](https://github.com/Socret360/akara-python) is an open-source Khmer spellchecker with its own dictionary. Here every method searches that dictionary.
+
+| Found / first, 428 Khmer misspellings among 41,552 dictionary words | |
+|---|---|
+| ICU + fuzzy | 43 / 14 |
+| 3-letter pieces | 57 / 26 |
+| 2-letter pieces | 66 / 29 |
+| Spell check | 78 / 34 |
+| AKARA | 80 / 32 |
+| **This method** | **80 / 35** |
+| This method + second look | 85 / 39 |
+
+This method and AKARA are level. Everything scores lower than in the first table because there are more similar words to choose from, so the 92 above is for a smaller list (15,269).
+The second look compares the first 100 results letter by letter. It helps in dictionaries and is off by default.
+
 ### Long text
 
 The 582 Wikipedia typos again, searched in 60,000 paragraphs. The windows were set up on Thai and not changed for Khmer.
