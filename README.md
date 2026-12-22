@@ -8,9 +8,10 @@ so songs, names and pages are there but people can't find them.
   <img src="data/chart-light.svg" alt="If you misspell a Khmer word, can search still find it? How often each method finds the right word, and how many unrelated results it shows. The numbers are in the table under Other tools.">
 </picture>
 
-- **Most tools split Khmer into words first.** One wrong letter and they don't recognize the word, so they find it less than 20 times out of 100.
+- **Splitting Khmer into words first is the usual way, but it breaks on typos.** One wrong letter and the word isn't recognized, so it is found less
+  than 20 times out of 100. The general word splitters were made to split correctly spelled text. A low score here doesn't mean they are bad at that.
 - **Cutting text into 2 or 3 letters finds the most**, but more than half of what it shows is unrelated.
-- **This project is in between.** It pairs up neighbouring syllables instead of guessing words. With the typo rules it finds 63 out of 100
+- **This project is in between.** It pairs up neighbouring syllables (`KhmerBigramFilter`) instead of guessing words. With the typo rules it finds 63 out of 100
   and shows about 1 unrelated result.
 
 \*Lucene's default shows nothing unrelated because it finds nothing.
