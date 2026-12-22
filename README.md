@@ -67,6 +67,22 @@ StandardAnalyzer scores 0% because every search is a part or a variation of a ti
 follow the same rules the filter normalizes, so 100% there shows that the rules work, not how often people type that way.
 The song list is private and not in this repository; run it on your own with `scripts/song_queries.py` and `SongBench`.
 
+#### Finding short searches with a typo
+
+One typo in a short search can break all of its pairs. A second field with single clusters only (`outputBigrams=false`),
+searched together with the pairs at equal weight, recovers most of them. Two random runs on the songs, and the Wikipedia
+sets (`BoostBench`), right answer in the top 10:
+
+| Search | pairs | pairs + singles field |
+|---|---|---|
+| songs: one typo | 81-82% | **96-98%** |
+| songs: all variations at once | 74% | **98-99%** |
+| songs: piece + artist name | 94% | **99-100%** |
+| Wikipedia: alias | 73.3% | **76.6%** |
+| Wikipedia: typo | 98.0% | **99.8%** |
+
+Speed on Khmer titles, one thread: StandardTokenizer 158 M chars/s, ICUTokenizer 15 M, KhmerBigramFilter 28 M.
+
 A random sample of 14 of these searches (without typos) on Spotify, Songs tab, 21 Dec 2026: 5 found the song in the top 10.
 Spotify searches a far larger catalogue, so this is not a like-for-like comparison. It did find some titles from a middle
 piece, so it does more than match whole titles.
