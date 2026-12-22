@@ -2,8 +2,7 @@
 NAMES = {"NGramTokenizer, 2 letters": "2-letter pieces", "NGramTokenizer, 3 letters": "3-letter pieces", "KhmerBigramFilter + KhmerQuery": "Syllable pairs + typo rules",
          "KhmerBigramFilter": "Syllable pairs", "Meilisearch splitter (charabia)": "Meilisearch's word splitter", "ICU + Wikimedia reordering": "ICU + Wikimedia's reordering",
          "ICU": "ICU, Lucene's Khmer option"}
-GROUPS = [("Used in search engines", ["NGramTokenizer, 2 letters", "NGramTokenizer, 3 letters", "Meilisearch splitter (charabia)", "ICU + Wikimedia reordering", "ICU", "Lucene default"]),
-          ("This project", ["KhmerBigramFilter + KhmerQuery", "KhmerBigramFilter"]),
+GROUPS = [("Made for search (blue: this project)", ["KhmerBigramFilter + KhmerQuery", "KhmerBigramFilter", "NGramTokenizer, 2 letters", "NGramTokenizer, 3 letters", "Meilisearch splitter (charabia)", "ICU + Wikimedia reordering", "ICU", "Lucene default"]),
           ("General word splitters, not made for typos", ["khmer-tokenizer-core", "khmer_segmenter", "khmerns (neural)", "chamkho", "khmer-nltk", "khmercut"])]
 rows = []
 for l in open("data/results-other-tools.md", encoding="utf8"):
