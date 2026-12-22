@@ -31,16 +31,17 @@ This is used for searches of up to 16 letters. Longer searches use the whole tex
 |---|---|---|---|
 | Lucene default\* | 0 / 0 | 0 / 0 | 0 / 0 |
 | ICU word splitter\* | 11 / 9 | 68 / 48 | 30 / 23 |
-| ICU + fuzzy search\* (the usual typo setting) | 47 / 31 | 72 / 56 | 30 / 22 |
+| ICU + fuzzy search (a usual typo setting) | 47 / 31 | 72 / 56 | 59 / 49 |
 | 2-letter pieces | 81 / 48 | 99 / 93 | 84 / 72 |
 | 3-letter pieces | 71 / 42 | 98 / 89 | 86 / 74 |
-| Simple spell check | 94 / 64 | 100 / 95 | not possible |
+| Simple spell check, then search | 94 / 64 | 100 / 95 | 87 / 83 |
 | **This method** | **92 / 58** | **99 / 94** | **87 / 75** |
 
 \*Searched the usual way, in whole texts without windows.
 
 - **Compared with word splitting, the gap is large everywhere.** Fuzzy search doesn't close it, because a typo also changes where the words are cut.
-- **A simple spell check is just as good on single words.** It compares the search with every title, so it can't search inside a text.
+- **A simple spell check does as well, and puts the right one first more often.** It needs a word list, and here the list always had the right word in it. This method is for when
+  you don't have one.
 - **What each part adds** on the 447 misspellings: the first and last letter do most of the work (81 to 91 found). The sound rules add about 4 more.
   Syllable pairs don't help with typos. They help when you type only part of a title, and in long text.
 
@@ -50,19 +51,19 @@ The 582 Wikipedia typos again, searched in 60,000 paragraphs. The windows were s
 
 | Found / first, out of 100 | Whole text | Best window |
 |---|---|---|
-| ICU + fuzzy search | 30 / 22 | not tested |
+| ICU + fuzzy search | 30 / 22 | 59 / 49 |
 | 2-letter pieces | 50 / 44 | 84 / 72 |
 | 3-letter pieces | 68 / 59 | 86 / 74 |
 | **This method** | 68 / 59 | **87 / 75** |
 
-- **The windows do most of the work here.** Any of the letter methods improves a lot with them.
-- With windows, this method is 3 points ahead of 2-letter pieces (95% interval 1 to 5). The 1 point over 3-letter pieces could be chance (-0.3 to 2.6).
+- **The windows do most of the work here.** Every method improves a lot with them, fuzzy search too, which goes from 30 to 59.
+- With windows, this method is 3 points ahead of 2-letter pieces (95% interval 1 to 5). The 1 point over 3-letter pieces could be chance (-0.3 to 2.7).
 - The windows have to be indexed as texts of their own, so the index more than doubles.
 
 ## Read the numbers with care
 
 - About 6 of the 10 results shown for a typo are unrelated. The right word is usually near the top, the rest is noisy.
-- The 447 misspellings come from real search sessions, each made by at least 5 people. The rules were written while looking at the other half
+- The 447 misspellings come from real search sessions, each made by at least 5 people, and at most two letters off. The rules were written while looking at the other half
   of that set. 9 typos ended up in both halves.
 - The Wikipedia typos were collected after the rules were final. Some are small rewordings, and many are long phrases, which are easy to find.
 - Letter pieces are an old idea. What this project adds is putting them together for Khmer and measuring them on real typos.
