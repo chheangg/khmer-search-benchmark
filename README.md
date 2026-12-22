@@ -100,7 +100,7 @@ correct word. A result is unrelated if it contains neither the typed text nor th
 |---|---|---|---|
 | ICUTokenizer | 11.0% | 8.7% | 5.1 |
 | KhmerBigramFilter, plain query | 50.6% | 34.2% | 3.4 |
-| **KhmerBigramFilter + KhmerQuery** | **65.8%** | **39.1%** | **2.3** |
+| **KhmerBigramFilter + KhmerQuery** | **63.3%** | **42.3%** | **1.2** |
 
 `KhmerQuery` is an example of how an app can search on top of the filter. It is not part of the Lucene filter. What it accounts for:
 
@@ -112,7 +112,8 @@ correct word. A result is unrelated if it contains neither the typed text nor th
 - Missing signs such as ់ ័ ៉ ៊, short and long vowels (ិ/ី/ឹ/ឺ, ុ/ូ), and in longer searches any wrong vowel (លអង for លំអង)
 - A last word that is not finished
 
-Exact spelling ranks first. A completely different cluster is only allowed if nothing else is found.
+It goes from strict to loose and stops at the first step that finds something: same spelling or sound, then other vowels and
+signs, then one or two different clusters. The last step is a guess, so it shows 3 results at most.
 
 The same held-out typos on 1,848 [songs from before 1975](https://huggingface.co/datasets/navinnseab/khmer-song-before-1975),
 for the 81 typos whose correct word is in 1 to 10 titles (`scripts/old_songs.py`):
@@ -121,7 +122,7 @@ for the 81 typos whose correct word is in 1 to 10 titles (`scripts/old_songs.py`
 |---|---|---|---|
 | ICUTokenizer | 8.6% | 59.5% | 1.5 |
 | KhmerBigramFilter, plain query | 32.1% | 83.8% | 0.7 |
-| **KhmerBigramFilter + KhmerQuery** | **71.6%** | **95.9%** | 1.5 |
+| **KhmerBigramFilter + KhmerQuery** | **67.9%** | **95.9%** | 0.7 |
 
 Whole web pages instead of titles: [KSE-Web3K](https://huggingface.co/datasets/Backkh/KSE-Web3K), 3,000 pages and the 293 searches
 with a relevant page (`scripts/kse.py`, `KseBench`). Its judgments are "silver", only partly checked by people:
@@ -131,7 +132,7 @@ with a relevant page (`scripts/kse.py`, `KseBench`). Its judgments are "silver",
 | StandardAnalyzer | 0.850 | 77.7% |
 | ICUTokenizer | 0.903 | 90.8% |
 | **KhmerBigramFilter, plain query** | **0.917** | **94.0%** |
-| KhmerBigramFilter + KhmerQuery | 0.849 | 85.3% |
+| KhmerBigramFilter + KhmerQuery | 0.717 | 70.2% |
 
 So `KhmerQuery` is for titles and names. For long texts, use the filter with a plain query.
 
@@ -139,10 +140,10 @@ Searches made from Wikipedia titles, 400 of each kind. Right title in the top 10
 
 | Search | ICUTokenizer | KhmerBigramFilter | + KhmerQuery |
 |---|---|---|---|
-| random piece of 2-3 clusters | 36.0%, 6.3 | 97.8%, 3.4 | **99.5%, 2.2** |
-| part of a sentence | 60.3%, 7.9 | 99.3%, 7.0 | **100%, 0.9** |
-| unfinished word | 26.3%, 7.5 | 70.3%, 6.1 | **99.0%, 1.6** |
-| one generated typo | 26.0%, 8.0 | 73.8%, 6.6 | **84.8%, 3.5** |
+| random piece of 2-3 clusters | 36.0%, 6.3 | 97.8%, 3.4 | **99.5%, 0.9** |
+| part of a sentence | 60.3%, 7.9 | 99.3%, 7.0 | **100%, 0.2** |
+| unfinished word | 26.3%, 7.5 | 70.3%, 6.1 | **99.0%, 1.0** |
+| one generated typo | 26.0%, 8.0 | 73.8%, 6.6 | **79.0%, 1.8** |
 
 One limit of the filter: a word of one cluster, such as ផ្កា, has no pair. With the default settings only 7-8% of such words
 are found, with `outputUnigrams=true` in the index analyzer 95-96%, and with ICUTokenizer 100%. (The words were chosen with

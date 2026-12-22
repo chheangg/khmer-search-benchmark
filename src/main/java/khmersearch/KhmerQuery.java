@@ -21,15 +21,12 @@ import org.apache.lucene.util.BytesRef;
  * clusters as they sound (name + "s", see {@link KhmerSound}).
  *
  * <ul>
- *   <li>A result needs the clusters of the search close together. 0 may be wrong of 1-2 clusters, 1 of 3-5, 2 of more: the
- *       lengths that Elasticsearch uses for fuzziness AUTO, counted in clusters.
- *   <li>At first only vowels and signs may be wrong. A different cluster is only allowed if nothing else is found.
+ *   <li>The clusters of the search are close together, spelled the same or sounding the same (see {@link KhmerSound}). Exact
+ *       spelling ranks first, and the first field, such as the title, counts most.
  *   <li>The last cluster may be unfinished, so it matches as a prefix.
- *   <li>Marks such as U+17C9 and U+17CA are ignored for matching, but not for ranking.
- *   <li>A wrong or missing vowel is a smaller mistake than a missing cluster: results with all the letters in order come first.
- *   <li>Words that sound the same are found too, but come after the exact ones. A silent U+179A at the end may be left out.
- *   <li>The first field, such as the title, counts most.
- *   <li>Ranking: matching pairs, and more if the whole search occurs in order without a gap, most of all with the same marks.
+ *   <li>Every part of the search has to match: a title and a singer, for example.
+ *   <li>Only if nothing is found: other vowels and signs, and a silent U+179A at the end. Then a different cluster: none of 1-2
+ *       may differ, 1 of 3-5, 2 of more, the lengths that Elasticsearch uses for fuzziness AUTO, counted in clusters. Only the best of those guesses are shown.
  * </ul>
  */
 public final class KhmerQuery {
@@ -42,6 +39,8 @@ public final class KhmerQuery {
   static final Pattern NYO = Pattern.compile("\u17D2\u1784");
   /** From this many clusters on, a search may be a sentence, whose words can be anywhere in a text. */
   static final int LONG = 6;
+  /** A different cluster is a guess, so only the best ones are shown. */
+  static final int GUESSES = 3;
   static final int EXPANSIONS = 1024;
 
   /** For searching. */
@@ -86,29 +85,35 @@ public final class KhmerQuery {
 
   static int mistakes(int clusters) { return clusters <= 2 ? 0 : clusters <= 5 ? 1 : 2; }
 
-  /** Strict rules first. Only if they find nothing, a cluster may be a different one. */
+  /** How much may differ: nothing but the sound, then vowels and signs, then a whole cluster. */
+  private static final int EXACT = 0, VOWELS = 1, CLUSTER = 2;
+
+  /** Goes from strict to loose, and stops at the first step that finds something. So a guess is never mixed with better results. */
   static TopDocs search(IndexSearcher s, String text, int n, String... fields) throws IOException {
-    var hits = s.search(build(text, false, fields), n);
-    if (hits.scoreDocs.length == 0) hits = s.search(build(text, true, fields), n);
-    if (hits.scoreDocs.length > 0) return hits;
-    try (var pairs = pairs(); var singles = singles()) { // a question, for example: its words are not next to each other in the answer
-      return terms(singles, text).size() < LONG ? hits : s.search(PartialBench.terms(pairs, text, fields, false), n);
+    TopDocs hits;
+    for (int level = EXACT; level <= CLUSTER; level++) for (boolean split : new boolean[] {false, true}) {
+      if (split && !text.strip().matches(".*\\s.*")) continue;
+      hits = s.search(build(text, level, split, BooleanClause.Occur.MUST, fields), level == CLUSTER ? Math.min(n, GUESSES) : n);
+      if (hits.scoreDocs.length > 0) return hits;
     }
+    try (var pairs = pairs(); var singles = singles()) { // a question, for example: its words are not next to each other in the answer
+      if (terms(singles, text).size() >= LONG) return s.search(PartialBench.terms(pairs, text, fields, false), n);
+    }
+    return s.search(build(text, EXACT, true, BooleanClause.Occur.SHOULD, fields), n); // any part of the search
   }
 
-  static Query build(String text, boolean loose, String... fields) throws IOException {
-    var all = new BooleanQuery.Builder(); var m = RUN.matcher(text);
+  /** @param split whether the parts between spaces may be in different places, such as a title and a singer */
+  static Query build(String text, int level, boolean split, BooleanClause.Occur occur, String... fields) throws IOException {
+    var all = new BooleanQuery.Builder(); var m = RUN.matcher(text); boolean unfinished = !FINISHED.matcher(text).find();
     try (var pairs = pairs(); var singles = singles(); var sound = new KhmerSound()) {
       while (m.find()) {
-        boolean open = m.end() == text.length() && !FINISHED.matcher(text).find();
         boolean khmer = m.group().codePoints().anyMatch(c -> Character.UnicodeScript.of(c) == Character.UnicodeScript.KHMER);
-        var one = terms(singles, m.group()); if (one.isEmpty()) continue;
-        var two = terms(pairs, m.group());
-        var heard = terms(sound, m.group());
-        if (khmer) all.add(best(fields, f -> khmer(f, one, two, heard, open, loose)), BooleanClause.Occur.SHOULD);
-        else for (int i = 0; i < one.size(); i++) {
-          String t = one.get(i); boolean last = open && i == one.size() - 1;
-          all.add(best(fields, f -> term(f, t, last)), BooleanClause.Occur.SHOULD);
+        String[] parts = split && khmer ? m.group().strip().split("\\s+") : new String[] {m.group()};
+        for (int k = 0; k < parts.length; k++) {
+          String part = parts[k]; boolean open = unfinished && m.end() == text.length() && k == parts.length - 1;
+          var one = terms(singles, part); if (one.isEmpty()) continue;
+          if (khmer) { var two = terms(pairs, part); var heard = terms(sound, part); all.add(best(fields, f -> khmer(f, one, two, heard, open, level)), occur); }
+          else for (int i = 0; i < one.size(); i++) { String t = one.get(i); boolean last = open && i == one.size() - 1; all.add(best(fields, f -> term(f, t, last)), occur); }
         }
       }
     }
@@ -127,20 +132,23 @@ public final class KhmerQuery {
     return open ? new PrefixQuery(t, new MultiTermQuery.TopTermsBlendedFreqScoringRewrite(50)) : new TermQuery(t);
   }
 
-  private static Query khmer(String field, List<String> one, List<String> two, List<String> heard, boolean open, boolean loose) {
-    int n = one.size(), wrong = mistakes(n); var parts = new IntervalsSource[n];
-    for (int i = 0; i < n; i++) parts[i] = open && i == n - 1
-        ? Intervals.or(starts(one.get(i)).stream().map(s -> Intervals.prefix(new BytesRef(s), EXPANSIONS)).toArray(IntervalsSource[]::new))
-        : Intervals.term(one.get(i));
-    var letters = new IntervalsSource[n];
+  private static IntervalsSource prefix(String cluster, int level) {
+    var all = level == EXACT ? List.of(cluster) : starts(cluster);
+    return Intervals.or(all.stream().map(x -> Intervals.prefix(new BytesRef(x), EXPANSIONS)).toArray(IntervalsSource[]::new));
+  }
+
+  private static Query khmer(String field, List<String> one, List<String> two, List<String> heard, boolean open, int level) {
+    int n = one.size(), wrong = mistakes(n); var parts = new IntervalsSource[n]; var letters = new IntervalsSource[n];
     for (int i = 0; i < n; i++) {
-      String l = SIGNS.matcher(one.get(i)).replaceAll(""); if (l.isEmpty()) l = one.get(i);
-      letters[i] = open && i == n - 1 ? Intervals.prefix(new BytesRef(l), EXPANSIONS) : Intervals.term(l);
+      boolean last = open && i == n - 1; String c = one.get(i), l = SIGNS.matcher(c).replaceAll(""); if (l.isEmpty()) l = c;
+      parts[i] = last ? prefix(c, level) : Intervals.term(c);
+      letters[i] = last && l.equals(c) ? prefix(l, EXACT) : Intervals.term(l); // no subscript can follow a vowel
     }
-    var near = n == 1 ? parts[0] : Intervals.maxwidth(n + wrong, wrong == 0 ? Intervals.ordered(parts) : Intervals.atLeast(n - wrong, parts));
-    var sound = sound(field + "s", heard, open);
-    var b = new BooleanQuery.Builder().add(new ConstantScoreQuery(new BooleanQuery.Builder().add(sound, BooleanClause.Occur.SHOULD).add(!loose && n > 2 ? new BooleanQuery.Builder().add(new IntervalQuery(field + "1", Intervals.maxwidth(n + wrong, Intervals.ordered(parts))), BooleanClause.Occur.SHOULD)
-        .add(new IntervalQuery(field + "0", Intervals.phrase(letters)), BooleanClause.Occur.SHOULD).build() : new IntervalQuery(field + "1", near), BooleanClause.Occur.SHOULD).build()), BooleanClause.Occur.MUST);
+    var sound = sound(field + "s", heard, open, level); var match = new BooleanQuery.Builder().add(sound, BooleanClause.Occur.SHOULD);
+    var near = n == 1 ? parts[0] : Intervals.maxwidth(n + wrong, level == CLUSTER ? Intervals.atLeast(n - wrong, parts) : Intervals.ordered(parts));
+    match.add(new IntervalQuery(field + "1", near), BooleanClause.Occur.SHOULD);
+    if (level >= VOWELS && n > 2) match.add(new IntervalQuery(field + "0", Intervals.phrase(letters)), BooleanClause.Occur.SHOULD);
+    var b = new BooleanQuery.Builder().add(new ConstantScoreQuery(match.build()), BooleanClause.Occur.MUST);
     b.add(new BoostQuery(new ConstantScoreQuery(sound), n), BooleanClause.Occur.SHOULD);
     if (n == 1) { // no pairs to rank by
       b.add(new TermQuery(new Term(field + "1", one.get(0))), BooleanClause.Occur.SHOULD);
@@ -149,7 +157,7 @@ public final class KhmerQuery {
     }
     for (int i = 0; i < two.size(); i++) b.add(term(field, two.get(i), open && i == two.size() - 1), BooleanClause.Occur.SHOULD);
     b.add(constant(field + "1", Intervals.phrase(parts), 1), BooleanClause.Occur.SHOULD);
-    if (wrong > 0) b.add(constant(field + "0", Intervals.phrase(letters), 2 * n), BooleanClause.Occur.SHOULD);
+    if (level >= VOWELS && wrong > 0) b.add(constant(field + "0", Intervals.phrase(letters), 2 * n), BooleanClause.Occur.SHOULD);
     var exact = new IntervalsSource[two.size()];
     for (int i = 0; i < exact.length; i++) exact[i] = open && i == exact.length - 1 ? Intervals.prefix(new BytesRef(two.get(i)), EXPANSIONS) : Intervals.term(two.get(i));
     b.add(constant(field, Intervals.phrase(exact), 2 * n), BooleanClause.Occur.SHOULD);
@@ -157,12 +165,11 @@ public final class KhmerQuery {
   }
 
   /** The clusters in order, as they sound. Not for very short searches: too many words would match. */
-  private static Query sound(String field, List<String> c, boolean open) {
-    if (c.size() > 1 && c.get(c.size() - 1).equals("\u179A")) { c = c.subList(0, c.size() - 1); open = false; }
+  private static Query sound(String field, List<String> c, boolean open, int level) {
+    if (level >= VOWELS && c.size() > 1 && c.get(c.size() - 1).equals("\u179A")) { c = c.subList(0, c.size() - 1); open = false; }
     if (String.join("", c).length() < 3) return new MatchNoDocsQuery();
     var p = new IntervalsSource[c.size()];
-    for (int i = 0; i < p.length; i++) p[i] = open && i == p.length - 1
-        ? Intervals.or(starts(c.get(i)).stream().map(s -> Intervals.prefix(new BytesRef(s), EXPANSIONS)).toArray(IntervalsSource[]::new)) : Intervals.term(c.get(i));
+    for (int i = 0; i < p.length; i++) p[i] = open && i == p.length - 1 ? prefix(c.get(i), level) : Intervals.term(c.get(i));
     return new IntervalQuery(field, Intervals.phrase(p));
   }
 

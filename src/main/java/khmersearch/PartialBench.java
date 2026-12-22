@@ -33,7 +33,7 @@ public final class PartialBench {
       systems.put("filter (PR default)", new Object[] {pairs, (Build) (t, f) -> terms(pairs, t, f, false)});
       systems.put("filter, outputUnigrams index", new Object[] {QueryBench.pr(true), (Build) (t, f) -> terms(pairs, t, f, false)});
       systems.put("filter, outputUnigrams index + unfinished last pair", new Object[] {QueryBench.pr(true), (Build) (t, f) -> terms(pairs, t, f, true)});
-      systems.put("filter + KhmerQuery", new Object[] {both, (Build) (t, f) -> KhmerQuery.build(t, false, f)});
+      systems.put("filter + KhmerQuery", new Object[] {both, (Build) (t, f) -> KhmerQuery.build(t, 0, false, BooleanClause.Occur.MUST, f)});
       if (Boolean.getBoolean("onlyKhmerQuery")) systems.keySet().removeIf(k -> !k.contains("KhmerQuery"));
       for (var e : systems.entrySet()) {
         var dir = new ByteBuffersDirectory(); boolean two = e.getValue()[0] == both;
