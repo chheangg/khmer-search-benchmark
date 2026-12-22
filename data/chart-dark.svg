@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="564" viewBox="0 0 880 564" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>If you misspell a Khmer word, can search still find it?</title><rect width="880" height="564" rx="12" fill="#191919"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="666" viewBox="0 0 880 666" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>If you misspell a Khmer word, can search still find it?</title><rect width="880" height="666" rx="12" fill="#191919"/>
 <text x="28" y="44" fill="#efefef" font-size="22" font-weight="600">If you misspell a Khmer word, can search still find it?</text>
 <text x="28" y="72" fill="#9c9c9c" font-size="14" font-weight="400">At least 75 people typed សំលេង when they wanted សំឡេង (voice). We searched 447 real misspellings like that.</text>
 <text x="262" y="124" fill="#efefef" font-size="15" font-weight="600">Finds the right word</text>
@@ -47,39 +47,60 @@
 <path d="M598 346h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
 <path d="M598 346h134.0q4 0 4 4v6q0 4 -4 4h-134.0z" fill="#6e6e6e"/>
 <text x="810" y="358" fill="#efefef" font-size="14" font-weight="400">7</text>
-<text x="28" y="392" fill="#efefef" font-size="14" font-weight="400">ICU + Wikimedia's reordering</text>
+<text x="28" y="392" fill="#efefef" font-size="14" font-weight="400">khmer_segmenter</text>
 <path d="M262 380h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M262 380h18.8q4 0 4 4v6q0 4 -4 4h-18.8z" fill="#6e6e6e"/>
-<text x="474" y="392" fill="#efefef" font-size="14" font-weight="400">11</text>
+<path d="M262 380h26.4q4 0 4 4v6q0 4 -4 4h-26.4z" fill="#6e6e6e"/>
+<text x="474" y="392" fill="#efefef" font-size="14" font-weight="400">15</text>
 <path d="M598 380h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M598 380h96.0q4 0 4 4v6q0 4 -4 4h-96.0z" fill="#6e6e6e"/>
-<text x="810" y="392" fill="#efefef" font-size="14" font-weight="400">5</text>
-<text x="28" y="426" fill="#efefef" font-size="14" font-weight="400">ICU, Lucene's Khmer option</text>
+<path d="M598 380h110.0q4 0 4 4v6q0 4 -4 4h-110.0z" fill="#6e6e6e"/>
+<text x="810" y="392" fill="#efefef" font-size="14" font-weight="400">6</text>
+<text x="28" y="426" fill="#efefef" font-size="14" font-weight="400">khmerns (neural)</text>
 <path d="M262 414h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M262 414h18.0q4 0 4 4v6q0 4 -4 4h-18.0z" fill="#6e6e6e"/>
-<text x="474" y="426" fill="#efefef" font-size="14" font-weight="400">11</text>
+<path d="M262 414h24.6q4 0 4 4v6q0 4 -4 4h-24.6z" fill="#6e6e6e"/>
+<text x="474" y="426" fill="#efefef" font-size="14" font-weight="400">14</text>
 <path d="M598 414h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M598 414h98.0q4 0 4 4v6q0 4 -4 4h-98.0z" fill="#6e6e6e"/>
-<text x="810" y="426" fill="#efefef" font-size="14" font-weight="400">5</text>
-<text x="28" y="460" fill="#efefef" font-size="14" font-weight="400">khmer-nltk</text>
+<path d="M598 414h28.0q4 0 4 4v6q0 4 -4 4h-28.0z" fill="#6e6e6e"/>
+<text x="810" y="426" fill="#efefef" font-size="14" font-weight="400">2</text>
+<text x="28" y="460" fill="#efefef" font-size="14" font-weight="400">ICU + Wikimedia's reordering</text>
 <path d="M262 448h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M262 448h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
-<text x="474" y="460" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M262 448h18.8q4 0 4 4v6q0 4 -4 4h-18.8z" fill="#6e6e6e"/>
+<text x="474" y="460" fill="#efefef" font-size="14" font-weight="400">11</text>
 <path d="M598 448h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M598 448h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
-<text x="810" y="460" fill="#efefef" font-size="14" font-weight="400">1</text>
-<text x="28" y="494" fill="#efefef" font-size="14" font-weight="400">khmercut</text>
+<path d="M598 448h96.0q4 0 4 4v6q0 4 -4 4h-96.0z" fill="#6e6e6e"/>
+<text x="810" y="460" fill="#efefef" font-size="14" font-weight="400">5</text>
+<text x="28" y="494" fill="#efefef" font-size="14" font-weight="400">ICU, Lucene's Khmer option</text>
 <path d="M262 482h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M262 482h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
-<text x="474" y="494" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M262 482h18.0q4 0 4 4v6q0 4 -4 4h-18.0z" fill="#6e6e6e"/>
+<text x="474" y="494" fill="#efefef" font-size="14" font-weight="400">11</text>
 <path d="M598 482h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-<path d="M598 482h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
-<text x="810" y="494" fill="#efefef" font-size="14" font-weight="400">1</text>
-<text x="28" y="528" fill="#efefef" font-size="14" font-weight="400">Lucene default</text>
+<path d="M598 482h98.0q4 0 4 4v6q0 4 -4 4h-98.0z" fill="#6e6e6e"/>
+<text x="810" y="494" fill="#efefef" font-size="14" font-weight="400">5</text>
+<text x="28" y="528" fill="#efefef" font-size="14" font-weight="400">chamkho</text>
 <path d="M262 516h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
-
-<text x="474" y="528" fill="#efefef" font-size="14" font-weight="400">0</text>
+<path d="M262 516h18.0q4 0 4 4v6q0 4 -4 4h-18.0z" fill="#6e6e6e"/>
+<text x="474" y="528" fill="#efefef" font-size="14" font-weight="400">11</text>
 <path d="M598 516h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 516h134.0q4 0 4 4v6q0 4 -4 4h-134.0z" fill="#6e6e6e"/>
+<text x="810" y="528" fill="#efefef" font-size="14" font-weight="400">7</text>
+<text x="28" y="562" fill="#efefef" font-size="14" font-weight="400">khmer-nltk</text>
+<path d="M262 550h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 550h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
+<text x="474" y="562" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M598 550h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 550h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
+<text x="810" y="562" fill="#efefef" font-size="14" font-weight="400">1</text>
+<text x="28" y="596" fill="#efefef" font-size="14" font-weight="400">khmercut</text>
+<path d="M262 584h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M262 584h13.0q4 0 4 4v6q0 4 -4 4h-13.0z" fill="#6e6e6e"/>
+<text x="474" y="596" fill="#efefef" font-size="14" font-weight="400">9</text>
+<path d="M598 584h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+<path d="M598 584h20.0q4 0 4 4v6q0 4 -4 4h-20.0z" fill="#6e6e6e"/>
+<text x="810" y="596" fill="#efefef" font-size="14" font-weight="400">1</text>
+<text x="28" y="630" fill="#efefef" font-size="14" font-weight="400">Lucene default</text>
+<path d="M262 618h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
 
-<text x="810" y="528" fill="#efefef" font-size="14" font-weight="400">0*</text>
+<text x="474" y="630" fill="#efefef" font-size="14" font-weight="400">0</text>
+<path d="M598 618h196.0q4 0 4 4v6q0 4 -4 4h-196.0z" fill="#282828"/>
+
+<text x="810" y="630" fill="#efefef" font-size="14" font-weight="400">0*</text>
 </svg>

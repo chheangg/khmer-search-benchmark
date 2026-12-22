@@ -26,7 +26,7 @@ public final class SegBench {
     lucene.put("KhmerBigramFilter", KhmerQuery.pairs()); lucene.put("NGramTokenizer, 2 letters", Analyzers.ngrams(2)); lucene.put("NGramTokenizer, 3 letters", Analyzers.ngrams(3));
     lucene.put("ICU + Wikimedia reordering", Analyzers.all().get("icu+reorder")); lucene.put("ICU", Analyzers.all().get("icu")); lucene.put("Lucene default", Analyzers.standard());
     for (var e : lucene.entrySet()) { var l = new ArrayList<List<String>>(); for (String t : text) l.add(KhmerQuery.terms(e.getValue(), t)); tools.put(e.getKey(), l); }
-    for (String[] n : new String[][] {{"charabia", "Meilisearch splitter (charabia)"}, {"khmernltk", "khmer-nltk"}, {"khmercut", "khmercut"}, {"ktc", "khmer-tokenizer-core"}}) tools.put(n[1], Files.readAllLines(w.resolve(n[0] + ".seg")).stream().map(SegBench::split).toList());
+    for (String[] n : new String[][] {{"charabia", "Meilisearch splitter (charabia)"}, {"khmernltk", "khmer-nltk"}, {"khmercut", "khmercut"}, {"ktc", "khmer-tokenizer-core"}, {"viterbi", "khmer_segmenter"}, {"khmerns", "khmerns (neural)"}, {"chamkho", "chamkho"}}) tools.put(n[1], Files.readAllLines(w.resolve(n[0] + ".seg")).stream().map(SegBench::split).toList());
     tools.put("KhmerBigramFilter + KhmerQuery", null);
     var fold = new HashMap<String, String>(); for (int i = 0; i < meta.size(); i++) if (meta.get(i)[0].length() == 1) fold.put(meta.get(i)[1], KhmerNormalizer.fold(text.get(i).replace("\u200b", "")));
     System.out.println("| tool | searches | n | recall@10 | right at #1 | unrelated per search |\n|---|---|---|---|---|---|");

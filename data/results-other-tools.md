@@ -66,3 +66,21 @@
 | KhmerBigramFilter + KhmerQuery | real correct spelling | 356 | 100.0% | 90.2% | 0.6 |
 | KhmerBigramFilter + KhmerQuery | real typo | 447 | 63.3% | 42.3% | 1.2 |
 | KhmerBigramFilter + KhmerQuery | typo | 500 | 96.4% | 92.6% | 0.7 |
+| khmer_segmenter | alias | 3843 | 68.8% | 49.2% | 8.3 |
+| khmer_segmenter | encoding | 500 | 100.0% | 99.0% | 8.3 |
+| khmer_segmenter | partial | 500 | 94.1% | 99.8% | 3.8 |
+| khmer_segmenter | real correct spelling | 356 | 100.0% | 93.0% | 0.0 |
+| khmer_segmenter | real typo | 447 | 15.2% | 12.3% | 5.7 |
+| khmer_segmenter | typo | 500 | 84.2% | 63.2% | 8.7 |
+| khmerns (neural) | alias | 3843 | 64.1% | 45.8% | 7.9 |
+| khmerns (neural) | encoding | 500 | 100.0% | 99.0% | 8.3 |
+| khmerns (neural) | partial | 500 | 90.4% | 99.8% | 4.1 |
+| khmerns (neural) | real correct spelling | 356 | 100.0% | 93.0% | 1.1 |
+| khmerns (neural) | real typo | 447 | 14.3% | 8.3% | 1.6 |
+| khmerns (neural) | typo | 500 | 85.2% | 63.0% | 7.6 |
+| chamkho | alias | 3843 | 66.9% | 47.8% | 8.5 |
+| chamkho | encoding | 500 | 89.4% | 67.8% | 8.5 |
+| chamkho | partial | 500 | 91.9% | 99.8% | 3.5 |
+| chamkho | real correct spelling | 356 | 100.0% | 93.0% | 0.3 |
+| chamkho | real typo | 447 | 11.0% | 8.1% | 6.9 |
+| chamkho | typo | 500 | 82.0% | 62.4% | 8.7 |

@@ -181,8 +181,11 @@ is the same: BM25, OR, top 10. Sorted by real typos found.
 | **KhmerBigramFilter** | 73.3% | 50.6% | 34.2% | 3.4 |
 | Meilisearch splitter (charabia) | 62.2% | 18.6% | 15.0% | 6.7 |
 | khmer-tokenizer-core | 67.6% | 16.1% | 13.2% | 6.9 |
+| khmer_segmenter | 68.8% | 15.2% | 12.3% | 5.7 |
+| khmerns (neural) | 64.1% | 14.3% | 8.3% | 1.6 |
 | ICU + Wikimedia reordering | 62.6% | 11.4% | 9.2% | 5.0 |
 | ICU | 61.3% | 11.0% | 8.7% | 5.1 |
+| chamkho | 66.9% | 11.0% | 8.1% | 6.9 |
 | khmer-nltk | 63.4% | 8.5% | 6.0% | 1.2 |
 | khmercut | 62.9% | 8.5% | 6.0% | 1.2 |
 | Lucene default | 17.7% | 0.0% | 0.0% | 0.0 |
@@ -193,7 +196,8 @@ is the same: BM25, OR, top 10. Sorted by real typos found.
 - This compares how the tools split text, not whole search engines. Meilisearch has its own typo matching, which is not used here.
 - ICU + Wikimedia reordering is a rebuild of their method, not their plugin.
 
-Versions: charabia 0.10.0, khmer-nltk 1.6, khmercut 0.2.0, khmer-tokenizer-core at f38eae5. All sets: [data/results-other-tools.md](data/results-other-tools.md).
+Versions: charabia 0.10.0, khmer-nltk 1.6, khmercut 0.2.0, khmer-tokenizer-core at f38eae5,
+[khmer_segmenter](https://github.com/Sovichea/khmer_segmenter) at d21973f, khmerns 0.0.4, chamkho at 90ac509. All sets: [data/results-other-tools.md](data/results-other-tools.md).
 Rerun with `scripts/other_tools/run.sh` (needs Rust), then `python3 scripts/chart.py`.
 
 ### Read the numbers with care
